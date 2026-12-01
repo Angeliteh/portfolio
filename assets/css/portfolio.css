@@ -53,6 +53,11 @@ body {
 a { color: var(--accent); text-decoration: none; transition: color var(--transition); }
 a:hover { color: #34d399; }
 
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 img { max-width: 100%; display: block; }
 
 ul { list-style: none; }
@@ -563,6 +568,86 @@ strong { color: var(--text); font-weight: 600; }
   border-color: var(--border-mid);
   background: var(--bg-hover);
 }
+
+/* ── Product 16:9 Media Preview & Accessible Hover Video ── */
+.product-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #0d1117;
+  margin-bottom: 2px;
+}
+
+.product-media-img,
+.product-media-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.product-media--contain .product-media-img {
+  object-fit: contain;
+  object-position: center;
+  padding: 6px;
+}
+
+.product-media-video {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .product-media-video {
+    transition: opacity 0.25s ease;
+  }
+  .product-media.is-hovered .product-media-video {
+    opacity: 1;
+  }
+}
+
+.product-media.is-playing .product-media-video {
+  opacity: 1;
+}
+
+.product-media-toggle {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(13, 17, 23, 0.85);
+  color: #e6edf3;
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.product-media-toggle:hover,
+.product-media-toggle:focus-visible,
+.product-media-toggle[aria-pressed="true"] {
+  opacity: 1;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.product-icon-cyan { background: rgba(6, 182, 212, 0.12); color: #22d3ee; border: 1px solid rgba(6,182,212,0.22); }
+.product-icon-orange { background: rgba(227, 179, 65, 0.12); color: var(--orange); border: 1px solid rgba(227,179,65,0.22); }
 
 .product-header {
   display: flex;

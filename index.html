@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Angel Espinoza — Full-Stack Software Engineer, AI & Automation Engineer, and Product Builder. Creator of CSV Enricher, VioAgents, MassMSG, and Forensic Suite. 20+ clients served, multiple products in production."
+      content="Angel Espinoza — Product Engineer, Full-Stack &amp; AI Systems Engineer. Creator of CSV Analyst, VioAgents, VioStudio, Capri AI, Veloa, MassMSG &amp; Forensic Suite."
     />
     <meta name="author" content="Angel Espinoza" />
 
-    <title>Angel Espinoza — Product Engineer</title>
+    <title>Angel Espinoza — Product &amp; AI Systems Engineer</title>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -70,8 +70,14 @@
               </p>
 
               <div class="hero-cta">
-                <a href="https://csvanalyst.com/" target="_blank" class="btn-primary">
+                <a href="https://csvanalyst.com/" target="_blank" rel="noopener noreferrer" class="btn-primary">
                   <i class="fas fa-external-link-alt"></i> <span data-i18n="landing.hero.primaryCta">Ver CSV Analyst en vivo</span>
+                </a>
+                <a href="assets/cv/Resume-Juan-Angel-Payan-EN.pdf" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                  <i class="fas fa-file-pdf"></i> <span data-i18n="landing.hero.resumeEnCta">Resume (EN)</span>
+                </a>
+                <a href="assets/cv/CV-Juan-Angel-Payan-ES.pdf" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                  <i class="fas fa-file-pdf"></i> <span data-i18n="landing.hero.resumeEsCta">CV (ES)</span>
                 </a>
                 <a href="#section5" class="btn-secondary" data-i18n="landing.hero.secondaryCta">Contáctame</a>
               </div>
@@ -82,13 +88,13 @@
               <div class="about-block">
                 <div class="section-label" data-i18n="landing.about.label">Sobre mí</div>
                 <p data-i18n="landing.about.p1">
-                  Durante los últimos años he diseñado, desarrollado, desplegado y comercializado de forma independiente múltiples productos de software en producción, gestionando cada etapa desde la arquitectura del sistema y el backend hasta la infraestructura cloud, la entrega al cliente y el soporte continuo.
+                  Product Engineer y desarrollador Full-Stack especializado en plataformas SaaS en producción, orquestación multi-agente con IA, servidores MCP, video programático y automatización de navegadores y hardware.
                 </p>
                 <p data-i18n="landing.about.p2">
-                  Mi stack abarca Python, FastAPI, React, Electron, Node.js, PostgreSQL, Supabase e integración con LLMs. He entregado soluciones para más de 20 clientes de negocio en educación, automatización, forense digital y e-commerce.
+                  Mi stack abarca Python, FastAPI, React, Electron, Node.js, Remotion, PostgreSQL, Supabase, Playwright (CDP) y ADB. He entregado más de 20 soluciones en producción para educación, e-commerce, operación comercial y forense digital.
                 </p>
                 <p data-i18n="landing.about.p3">
-                  Lo que me diferencia: pienso como fundador. Cada sistema que construyo está diseñado para resolver un problema real, sobrevivir en producción y generar valor de negocio medible, no solo pasar una revisión de código.
+                  Pienso como fundador: cada sistema está diseñado para sobrevivir en producción, costar lo mínimo posible de operar y generar valor de negocio medible.
                 </p>
               </div>
 
@@ -98,8 +104,8 @@
                   <div class="stat-label" data-i18n="landing.about.stats.clients">Clientes atendidos</div>
                 </div>
                 <div class="stat-card">
-                  <div class="stat-number">4</div>
-                  <div class="stat-label" data-i18n="landing.about.stats.products">Productos comerciales</div>
+                  <div class="stat-number">6+</div>
+                  <div class="stat-label" data-i18n="landing.about.stats.products">Sistemas principales</div>
                 </div>
                 <div class="stat-card">
                   <div class="stat-number">3+</div>
@@ -123,16 +129,50 @@
           <div class="container">
 
             <div class="section-header">
-              <h2 class="section-title" data-i18n="landing.products.title">Productos Comerciales</h2>
+              <h2 class="section-title" data-i18n="landing.products.title">Productos y Sistemas</h2>
               <p class="section-subtitle" data-i18n="landing.products.subtitle">
-                Software que construí, desplegué y comercialicé, hoy en producción con usuarios reales
+                Software SaaS, agentes de IA y automatización que diseñé, desplegué y opero en producción
               </p>
             </div>
 
             <div class="products-grid">
 
-              <!-- ── CSV ENRICHER ── -->
+              <!-- ── CSV ANALYST ── -->
               <div class="product-card">
+                <div class="product-media" data-video-card>
+                  <img
+                    class="product-media-img"
+                    src="assets/images/products/csv-analyst.png"
+                    alt="Interfaz web de CSV Analyst para enriquecimiento de datos con IA"
+                    width="1440"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <video
+                    class="product-media-video"
+                    width="960"
+                    height="540"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    loading="lazy"
+                    aria-hidden="true"
+                  >
+                    <source data-src="assets/media/csv-analyst-hover.mp4" type="video/mp4" />
+                  </video>
+                  <button
+                    type="button"
+                    class="product-media-toggle"
+                    aria-pressed="false"
+                    aria-label="Reproducir demo en video de CSV Analyst"
+                  >
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span data-i18n="landing.products.previewBtn">Demo</span>
+                  </button>
+                </div>
+
                 <div class="product-header">
                   <div class="product-icon-wrap product-icon-blue">
                     <i class="fas fa-table"></i>
@@ -143,19 +183,18 @@
                 </div>
 
                 <div>
-                  <h3 class="product-name">CSV Enricher</h3>
-                  <p class="product-type" data-i18n="landing.products.csv.type">B2B SaaS · Procesamiento de Datos con IA</p>
+                  <h3 class="product-name">CSV Analyst</h3>
+                  <p class="product-type" data-i18n="landing.products.csv.type">B2B SaaS · Enriquecimiento de datos con IA</p>
                 </div>
 
                 <p class="product-desc" data-i18n="landing.products.csv.desc">
-                  Plataforma SaaS impulsada por IA que transforma horas de trabajo manual en hojas de cálculo en pipelines automatizados de 2 minutos. Usuarios no técnicos pueden enriquecer, clasificar y limpiar datos CSV a escala usando plantillas reutilizables y perfiles de negocio personalizados que inyectan contexto directamente en prompts de OpenAI.
+                  Plataforma SaaS que convierte horas de limpieza y clasificación manual en hojas de cálculo en pipelines automáticos con OpenAI, Stripe por uso y procesamiento por lotes.
                 </p>
 
                 <ul class="product-highlights">
-                  <li data-i18n="landing.products.csv.highlights.item1">Plantillas de IA reutilizables con perfiles de negocio personalizables</li>
-                  <li data-i18n="landing.products.csv.highlights.item2">Suscripciones con Stripe y facturación por créditos</li>
-                  <li data-i18n="landing.products.csv.highlights.item3">Procesamiento por lotes para datasets grandes sin sobrecargar la API</li>
-                  <li data-i18n="landing.products.csv.highlights.item4">Auth con Supabase, PostgreSQL y Cloudflare en infraestructura real de producción</li>
+                  <li data-i18n="landing.products.csv.highlights.item1">10 filas gratis sin registro + pagos únicos con Stripe desde $9 USD</li>
+                  <li data-i18n="landing.products.csv.highlights.item2">Plantillas reutilizables con contexto de negocio inyectado por lote</li>
+                  <li data-i18n="landing.products.csv.highlights.item3">64 páginas indexadas en Google · FastAPI, React, Supabase y Cloudflare</li>
                 </ul>
 
                 <div class="product-stack">
@@ -164,12 +203,11 @@
                   <span class="stack-tag">OpenAI</span>
                   <span class="stack-tag">Stripe</span>
                   <span class="stack-tag">Supabase</span>
-                  <span class="stack-tag">PostgreSQL</span>
                   <span class="stack-tag">Cloudflare</span>
                 </div>
 
                 <div class="product-actions">
-                  <a href="https://csvanalyst.com/" target="_blank" class="product-btn-live">
+                  <a href="https://csvanalyst.com/" target="_blank" rel="noopener noreferrer" class="product-btn-live">
                     <i class="fas fa-external-link-alt"></i> csvanalyst.com
                   </a>
                   <a href="proyectos/csv-enricher.html" class="product-btn-case" data-i18n="landing.common.caseStudy">Caso de estudio →</a>
@@ -178,6 +216,40 @@
 
               <!-- ── VIOAGENTS ── -->
               <div class="product-card">
+                <div class="product-media" data-video-card>
+                  <img
+                    class="product-media-img"
+                    src="assets/images/products/vioagents.png"
+                    alt="Panel y landing de VioAgents para agentes autónomos de negocio"
+                    width="1440"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <video
+                    class="product-media-video"
+                    width="960"
+                    height="540"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    loading="lazy"
+                    aria-hidden="true"
+                  >
+                    <source data-src="assets/media/vioagents-hover.mp4" type="video/mp4" />
+                  </video>
+                  <button
+                    type="button"
+                    class="product-media-toggle"
+                    aria-pressed="false"
+                    aria-label="Reproducir demo en video de VioAgents"
+                  >
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span data-i18n="landing.products.previewBtn">Demo</span>
+                  </button>
+                </div>
+
                 <div class="product-header">
                   <div class="product-icon-wrap product-icon-purple">
                     <i class="fas fa-robot"></i>
@@ -189,18 +261,17 @@
 
                 <div>
                   <h3 class="product-name">VioAgents</h3>
-                  <p class="product-type" data-i18n="landing.products.vioagents.type">SaaS multi-tenant · Agentes de IA para negocio</p>
+                  <p class="product-type" data-i18n="landing.products.vioagents.type">SaaS multi-tenant · Agentes autónomos B2B</p>
                 </div>
 
                 <p class="product-desc" data-i18n="landing.products.vioagents.desc">
-                  Plataforma de IA conversacional para automatización de negocio. Agentes especializados para ventas, citas y FAQs, impulsados por un sistema de orquestación cognitiva propio que elimina alucinaciones al trabajar con catálogos reales y calendarios en vivo.
+                  Plataforma conversacional multi-tenant con orquestación cognitiva propia sin LangChain, inventario real en CSV, agendado en Google Calendar y cotizaciones PDF.
                 </p>
 
                 <ul class="product-highlights">
-                  <li data-i18n="landing.products.vioagents.highlights.item1">Arquitectura propia de orquestación de IA sin dependencia de LangChain</li>
-                  <li data-i18n="landing.products.vioagents.highlights.item2">Integración con Google Calendar para agendado real</li>
-                  <li data-i18n="landing.products.vioagents.highlights.item3">Búsqueda inteligente en catálogos CSV con lógica de cross-sell y upsell</li>
-                  <li data-i18n="landing.products.vioagents.highlights.item4">Cotizaciones PDF autogeneradas y widget embebible</li>
+                  <li data-i18n="landing.products.vioagents.highlights.item1">Orquestación propia anti-alucinaciones conectada a stock real</li>
+                  <li data-i18n="landing.products.vioagents.highlights.item2">Agendamiento en Google Calendar, upsell y cotizaciones PDF automáticas</li>
+                  <li data-i18n="landing.products.vioagents.highlights.item3">Widget embebible para clientes y backend en FastAPI + Cloudflare Pages</li>
                 </ul>
 
                 <div class="product-stack">
@@ -213,15 +284,199 @@
                 </div>
 
                 <div class="product-actions">
-                  <a href="https://ai-agents-vio-1-0-yqum.onrender.com/" target="_blank" class="product-btn-live">
+                  <a href="https://vioagents-landing.pages.dev/" target="_blank" rel="noopener noreferrer" class="product-btn-live">
                     <i class="fas fa-external-link-alt"></i> <span data-i18n="landing.products.vioagents.liveDemo">Demo en vivo</span>
                   </a>
                   <a href="proyectos/vioagents.html" class="product-btn-case" data-i18n="landing.common.caseStudy">Caso de estudio →</a>
                 </div>
               </div>
 
+              <!-- ── VIOSTUDIO (ADSREMOTION) ── -->
+              <div class="product-card">
+                <div class="product-media" data-video-card>
+                  <img
+                    class="product-media-img"
+                    src="assets/images/products/viostudio.jpg"
+                    alt="Video comercial programático generado por VioStudio con Remotion y React"
+                    width="960"
+                    height="540"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <video
+                    class="product-media-video"
+                    width="960"
+                    height="540"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    loading="lazy"
+                    aria-hidden="true"
+                  >
+                    <source data-src="assets/media/viostudio-hover.mp4" type="video/mp4" />
+                  </video>
+                  <button
+                    type="button"
+                    class="product-media-toggle"
+                    aria-pressed="false"
+                    aria-label="Reproducir demo en video de VioStudio"
+                  >
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span data-i18n="landing.products.previewBtn">Demo</span>
+                  </button>
+                </div>
+
+                <div class="product-header">
+                  <div class="product-icon-wrap product-icon-cyan">
+                    <i class="fas fa-film"></i>
+                  </div>
+                  <div class="product-status live">
+                    <span class="status-dot"></span> <span data-i18n="landing.products.status.live">Activo</span>
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="product-name">VioStudio (AdsRemotion)</h3>
+                  <p class="product-type" data-i18n="landing.products.viostudio.type">Motor de video programático · IA + Remotion</p>
+                </div>
+
+                <p class="product-desc" data-i18n="landing.products.viostudio.desc">
+                  Estudio automatizado de producción audiovisual que genera comerciales 1080×1920 con locución neuronal TTS, subtítulos dinámicos y renderizado declarativo en React.
+                </p>
+
+                <ul class="product-highlights">
+                  <li data-i18n="landing.products.viostudio.highlights.item1">Pipeline completo: guion con LLM, audio TTS y render 60 fps por código</li>
+                  <li data-i18n="landing.products.viostudio.highlights.item2">Composiciones reutilizables en Remotion, TypeScript y FFmpeg</li>
+                  <li data-i18n="landing.products.viostudio.highlights.item3">En producción diaria para creativos de marketing SaaS multi-producto</li>
+                </ul>
+
+                <div class="product-stack">
+                  <span class="stack-tag">React</span>
+                  <span class="stack-tag">Remotion</span>
+                  <span class="stack-tag">TypeScript</span>
+                  <span class="stack-tag">FFmpeg</span>
+                  <span class="stack-tag">Python</span>
+                  <span class="stack-tag">TTS AI</span>
+                </div>
+              </div>
+
+              <!-- ── CAPRI AI ── -->
+              <div class="product-card">
+                <div class="product-media product-media--contain">
+                  <img
+                    class="product-media-img"
+                    src="assets/images/products/capri-ai.png"
+                    alt="Widget de escritorio Capri AI con voz en tiempo real y automatización"
+                    width="380"
+                    height="700"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+
+                <div class="product-header">
+                  <div class="product-icon-wrap product-icon-orange">
+                    <i class="fas fa-microphone-alt"></i>
+                  </div>
+                  <div class="product-status commercial">
+                    <span class="status-dot"></span> <span data-i18n="landing.products.status.desktop">Escritorio</span>
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="product-name">Capri AI</h3>
+                  <p class="product-type" data-i18n="landing.products.capri.type">Asistente de escritorio · Voz y control autónomo</p>
+                </div>
+
+                <p class="product-desc" data-i18n="landing.products.capri.desc">
+                  Agente local para Windows con activación por voz, visión de pantalla, memoria persistente y tool-calling sobre el sistema operativo y navegador.
+                </p>
+
+                <ul class="product-highlights">
+                  <li data-i18n="landing.products.capri.highlights.item1">Audio bidireccional con Whisper, VAD y síntesis neuronal local</li>
+                  <li data-i18n="landing.products.capri.highlights.item2">Control nativo de ventanas, navegador y flujos de trabajo</li>
+                  <li data-i18n="landing.products.capri.highlights.item3">Enrutamiento híbrido Electron + FastAPI optimizado para baja latencia</li>
+                </ul>
+
+                <div class="product-stack">
+                  <span class="stack-tag">Electron</span>
+                  <span class="stack-tag">FastAPI</span>
+                  <span class="stack-tag">Python</span>
+                  <span class="stack-tag">Whisper</span>
+                  <span class="stack-tag">Playwright</span>
+                  <span class="stack-tag">SQLite</span>
+                </div>
+              </div>
+
+              <!-- ── VELOA (NEXO) ── -->
+              <div class="product-card">
+                <div class="product-media">
+                  <img
+                    class="product-media-img"
+                    src="assets/images/products/veloa.png"
+                    alt="Plataforma SaaS Veloa (antes Nexo) de invitaciones digitales interactivas y RSVP"
+                    width="1440"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+
+                <div class="product-header">
+                  <div class="product-icon-wrap product-icon-blue">
+                    <i class="fas fa-layer-group"></i>
+                  </div>
+                  <div class="product-status live">
+                    <span class="status-dot"></span> <span data-i18n="landing.products.status.live">Activo</span>
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="product-name">Veloa (Nexo)</h3>
+                  <p class="product-type" data-i18n="landing.products.veloa.type">SaaS B2C · Invitaciones Digitales & RSVP</p>
+                </div>
+
+                <p class="product-desc" data-i18n="landing.products.veloa.desc">
+                  SaaS autoservicio en producción (~13 clientes reales) para crear invitaciones digitales interactivas con editor visual, pases QR por invitado y confirmación vía WhatsApp.
+                </p>
+
+                <ul class="product-highlights">
+                  <li data-i18n="landing.products.veloa.highlights.item1">Editor visual en vivo con galerías, mapas GPS y mesa de regalos</li>
+                  <li data-i18n="landing.products.veloa.highlights.item2">Pases QR personalizados, panel de asistencia y pago único Stripe</li>
+                  <li data-i18n="landing.products.veloa.highlights.item3">Backend Python serverless en Vercel, Neon PostgreSQL y Cloudinary</li>
+                </ul>
+
+                <div class="product-stack">
+                  <span class="stack-tag">React</span>
+                  <span class="stack-tag">Python</span>
+                  <span class="stack-tag">PostgreSQL</span>
+                  <span class="stack-tag">Stripe</span>
+                  <span class="stack-tag">Cloudinary</span>
+                  <span class="stack-tag">Vercel</span>
+                </div>
+
+                <div class="product-actions">
+                  <a href="https://invitaciones-digitales-r.vercel.app/" target="_blank" rel="noopener noreferrer" class="product-btn-live">
+                    <i class="fas fa-external-link-alt"></i> <span data-i18n="landing.products.veloa.liveApp">Ver sitio</span>
+                  </a>
+                </div>
+              </div>
+
               <!-- ── MASSMSG ── -->
               <div class="product-card">
+                <div class="product-media">
+                  <img
+                    class="product-media-img"
+                    src="assets/images/products/massmsg.png"
+                    alt="Interfaz de escritorio de MassMSG para automatización de mensajería"
+                    width="1162"
+                    height="748"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+
                 <div class="product-header">
                   <div class="product-icon-wrap product-icon-green">
                     <i class="fas fa-paper-plane"></i>
@@ -232,19 +487,18 @@
                 </div>
 
                 <div>
-                  <h3 class="product-name">MassMSG</h3>
+                  <h3 class="product-name">MassMSG (RelayFlow)</h3>
                   <p class="product-type" data-i18n="landing.products.massmsg.type">RPA de escritorio · Automatización de navegador</p>
                 </div>
 
                 <p class="product-desc" data-i18n="landing.products.massmsg.desc">
-                  Plataforma de automatización de escritorio para flujos de mensajería de alto volumen. Corre completamente en local usando el propio perfil de Chrome del usuario y su IP residencial, haciéndola indistinguible de una operación manual.
+                  Suite local para flujos de mensajería multicanal sobre el navegador del usuario con cadencia humana, licenciamiento RSA + HWID y recuperación automática.
                 </p>
 
                 <ul class="product-highlights">
-                  <li data-i18n="landing.products.massmsg.highlights.item1">Motor stealth con velocidad variable, errores humanos simulados y bio-pausas</li>
-                  <li data-i18n="landing.products.massmsg.highlights.item2">Licenciamiento criptográfico RSA + HWID ligado por dispositivo</li>
-                  <li data-i18n="landing.products.massmsg.highlights.item3">Sistema heartbeat para evitar procesos zombie en caídas</li>
-                  <li data-i18n="landing.products.massmsg.highlights.item4">Soporte para WhatsApp Web, Gmail y Google Messages</li>
+                  <li data-i18n="landing.products.massmsg.highlights.item1">Motor stealth con velocidad variable, errores simulados y bio-pausas</li>
+                  <li data-i18n="landing.products.massmsg.highlights.item2">Licenciamiento criptográfico RSA + HWID ligado por equipo y heartbeat</li>
+                  <li data-i18n="landing.products.massmsg.highlights.item3">Soporte en WhatsApp Web, Gmail y Google Messages sin APIs externas</li>
                 </ul>
 
                 <div class="product-stack">
@@ -252,7 +506,6 @@
                   <span class="stack-tag">FastAPI</span>
                   <span class="stack-tag">React</span>
                   <span class="stack-tag">Playwright</span>
-                  <span class="stack-tag">Node.js</span>
                   <span class="stack-tag">RSA Licensing</span>
                 </div>
 
@@ -261,59 +514,35 @@
                 </div>
               </div>
 
-              <!-- ── FORENSIC SUITE ── -->
-              <div class="product-card">
-                <div class="product-header">
-                  <div class="product-icon-wrap product-icon-red">
-                    <i class="fas fa-shield-alt"></i>
-                  </div>
-                  <div class="product-status commercial">
-                    <span class="status-dot"></span> <span data-i18n="landing.products.status.commercial">Comercial</span>
-                  </div>
-                </div>
-
-                <div>
-                  <h3 class="product-name">Forensic Data Extractor Suite</h3>
-                  <p class="product-type" data-i18n="landing.products.forensic.type">Herramienta de escritorio · Forense digital</p>
-                </div>
-
-                <p class="product-desc" data-i18n="landing.products.forensic.desc">
-                  Aplicación de escritorio para adquisición de evidencia digital con validez legal. Extrae y sella criptográficamente conversaciones de WhatsApp y contenido Android, generando reportes PDF certificados con SHA-256 aptos para procesos judiciales.
-                </p>
-
-                <ul class="product-highlights">
-                  <li data-i18n="landing.products.forensic.highlights.item1">Integridad SHA-256 calculada inmediatamente al extraer</li>
-                  <li data-i18n="landing.products.forensic.highlights.item2">Certificados PDF forenses autogenerados con cadena de custodia</li>
-                  <li data-i18n="landing.products.forensic.highlights.item3">Extracción dual: WhatsApp Web con Playwright y almacenamiento Android con ADB</li>
-                  <li data-i18n="landing.products.forensic.highlights.item4">Procesamiento 100% local sin sacar datos del equipo del analista</li>
-                </ul>
-
-                <div class="product-stack">
-                  <span class="stack-tag">Electron</span>
-                  <span class="stack-tag">Node.js</span>
-                  <span class="stack-tag">Playwright</span>
-                  <span class="stack-tag">ADB</span>
-                  <span class="stack-tag">SHA-256</span>
-                  <span class="stack-tag">PDFKit</span>
-                </div>
-
-                <div class="product-actions">
-                  <a href="proyectos/forensic-suite.html" class="product-btn-case" data-i18n="landing.common.caseStudy">Caso de estudio →</a>
-                </div>
-              </div>
-
             </div><!-- /products-grid -->
 
             <!-- Additional work -->
             <div class="additional-work">
-              <h3 class="additional-title" data-i18n="landing.additional.title">Soluciones Comerciales Adicionales</h3>
+              <h3 class="additional-title" data-i18n="landing.additional.title">Soluciones Especializadas</h3>
               <div class="additional-grid">
+
+                <div class="additional-item">
+                  <i class="fas fa-shield-alt"></i>
+                  <div>
+                    <strong data-i18n="landing.additional.forensic.title">Forensic Data Extractor Suite</strong>
+                    <p data-i18n="landing.additional.forensic.desc">Adquisición forense 100% local de WhatsApp Web y Android (ADB) con sellado SHA-256 y reportes PDF certificados.</p>
+                    <a href="proyectos/forensic-suite.html" class="product-btn-case" style="margin-top:6px;display:inline-flex" data-i18n="landing.common.caseStudy">Caso de estudio →</a>
+                  </div>
+                </div>
+
+                <div class="additional-item">
+                  <i class="fas fa-search"></i>
+                  <div>
+                    <strong data-i18n="landing.additional.leads.title">Lead Intelligence Pipeline</strong>
+                    <p data-i18n="landing.additional.leads.desc">Plataforma interna de prospección con IA: scraping, enriquecimiento automatizado y scoring de clientes potenciales en producción.</p>
+                  </div>
+                </div>
 
                 <div class="additional-item">
                   <i class="fas fa-graduation-cap"></i>
                   <div>
-                    <strong data-i18n="landing.additional.education.title">Asistente con IA para instituciones educativas</strong>
-                    <p data-i18n="landing.additional.education.desc">SQL en lenguaje natural sobre bases institucionales. Generación automática de constancias, expedientes, PDFs y exportaciones a Excel.</p>
+                    <strong data-i18n="landing.additional.education.title">Asistente IA para instituciones educativas</strong>
+                    <p data-i18n="landing.additional.education.desc">SQL en lenguaje natural sobre bases escolares con generación automática de constancias, expedientes PDF y Excel.</p>
                   </div>
                 </div>
 
@@ -321,23 +550,7 @@
                   <i class="fas fa-file-excel"></i>
                   <div>
                     <strong data-i18n="landing.additional.excel.title">Plataforma empresarial de validación Excel</strong>
-                    <p data-i18n="landing.additional.excel.desc">Validación entre tablas, verificación de subtotales y consistencia matemática. Redujo semanas de trabajo manual a segundos.</p>
-                  </div>
-                </div>
-
-                <div class="additional-item">
-                  <i class="fas fa-search"></i>
-                  <div>
-                    <strong data-i18n="landing.additional.leads.title">Lead Factory</strong>
-                    <p data-i18n="landing.additional.leads.desc">Plataforma interna de generación de leads con IA. Combina scraping, enriquecimiento de datos y calificación automatizada. Actualmente en producción.</p>
-                  </div>
-                </div>
-
-                <div class="additional-item">
-                  <i class="fas fa-server"></i>
-                  <div>
-                    <strong data-i18n="landing.additional.web.title">Desarrollo web e infraestructura</strong>
-                    <p data-i18n="landing.additional.web.desc">Más de 15 sitios comerciales desplegados. Gestión de VPS Linux, Nginx, SSL/TLS, Cloudflare, DNS, Shopify y mantenimiento legacy en WordPress.</p>
+                    <p data-i18n="landing.additional.excel.desc">Validación entre hojas, subtotales y consistencia matemática que redujo semanas de auditoría manual a segundos.</p>
                   </div>
                 </div>
 
@@ -534,11 +747,11 @@
                   <span>FastAPI</span>
                   <span>Flask</span>
                   <span>React</span>
+                  <span>Remotion</span>
                   <span>Node.js</span>
                   <span>Electron</span>
                   <span>Vite</span>
                   <span>PyQt5</span>
-                  <span>Flutter</span>
                   <span>Tailwind CSS</span>
                 </div>
               </div>
@@ -547,12 +760,12 @@
                 <h4 class="skill-group-title" data-i18n="landing.skills.groups.ai">Inteligencia Artificial</h4>
                 <div class="skill-tags">
                   <span>OpenAI API</span>
+                  <span>Google Gemini</span>
                   <span>OpenRouter</span>
-                  <span>LLM Integration</span>
                   <span>Custom AI Orchestration</span>
-                  <span>Prompt Engineering</span>
+                  <span>Tool Calling & Agents</span>
+                  <span>Whisper / TTS</span>
                   <span>Natural Language SQL</span>
-                  <span>Structured Retrieval</span>
                 </div>
               </div>
 
@@ -569,13 +782,13 @@
               <div class="skill-group">
                 <h4 class="skill-group-title" data-i18n="landing.skills.groups.infrastructure">Infraestructura y DevOps</h4>
                 <div class="skill-tags">
+                  <span>Cloudflare</span>
                   <span>Linux / VPS</span>
                   <span>Docker</span>
                   <span>Nginx</span>
-                  <span>Cloudflare</span>
                   <span>SSL/TLS</span>
-                  <span>DNS Management</span>
-                  <span>SSH</span>
+                  <span>DNS & SEO</span>
+                  <span>GitHub Pages</span>
                   <span>Production Deployment</span>
                 </div>
               </div>
@@ -584,13 +797,13 @@
                 <h4 class="skill-group-title" data-i18n="landing.skills.groups.automation">Automatización y Datos</h4>
                 <div class="skill-tags">
                   <span>Playwright</span>
+                  <span>FFmpeg</span>
                   <span>Browser Automation</span>
                   <span>Web Scraping</span>
                   <span>REST APIs</span>
                   <span>Stripe</span>
                   <span>ADB</span>
                   <span>Data Pipelines</span>
-                  <span>Excel / CSV Processing</span>
                 </div>
               </div>
 
@@ -645,12 +858,26 @@
                   <a
                     href="https://csvanalyst.com/"
                     target="_blank"
+                    rel="noopener noreferrer"
                     class="contact-link"
                   >
                     <div class="contact-link-icon"><i class="fas fa-globe"></i></div>
                     <div>
-                      <div class="contact-link-label">CSV Enricher</div>
+                      <div class="contact-link-label">CSV Analyst</div>
                       <div class="contact-link-value">csvanalyst.com</div>
+                    </div>
+                  </a>
+
+                  <a
+                    href="https://vioagents-landing.pages.dev/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-link"
+                  >
+                    <div class="contact-link-icon"><i class="fas fa-robot"></i></div>
+                    <div>
+                      <div class="contact-link-label">VioAgents</div>
+                      <div class="contact-link-value">vioagents-landing.pages.dev</div>
                     </div>
                   </a>
                 </div>
@@ -663,6 +890,7 @@
                     id="whatsapp-cta"
                     href="https://wa.me/526182582819?text=Hola%20Angel%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20hablar%20contigo."
                     target="_blank"
+                    rel="noopener noreferrer"
                     class="cta-channel whatsapp"
                   >
                     <div class="cta-channel-icon"><i class="fab fa-whatsapp"></i></div>
@@ -675,18 +903,18 @@
 
                   <a
                     id="email-cta"
-                    href="mailto:angelEspinozam@gmail.com?subject=Oportunidad%20-%20Portfolio&body=Hola%20Angel%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20hablar%20contigo."
+                    href="mailto:bba126110@gmail.com?subject=Oportunidad%20-%20Portfolio&body=Hola%20Angel%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20hablar%20contigo."
                     class="cta-channel email"
                   >
                     <div class="cta-channel-icon"><i class="fas fa-envelope"></i></div>
                     <div>
                       <div class="cta-channel-label">Email</div>
-                      <div class="cta-channel-value">angelEspinozam@gmail.com</div>
+                      <div class="cta-channel-value">bba126110@gmail.com</div>
                     </div>
                     <i class="fas fa-arrow-right cta-channel-arrow"></i>
                   </a>
 
-                  <p class="contact-cta-note" data-i18n="contact.responseTime"><i class="fas fa-clock"></i> Respondo en menos de 24 horas</p>
+                  <p class="contact-cta-note"><i class="fas fa-clock" aria-hidden="true"></i> <span data-i18n="contact.responseTime">Respondo en menos de 24 horas</span></p>
                 </div>
 
               </div>
@@ -870,6 +1098,105 @@
         document.querySelectorAll(
           '.product-card, .proj-card, .stat-card, .skill-group, .additional-item, .contact-link'
         ).forEach(el => observer.observe(el));
+
+        // ── Hover / Tap Micro-Clip Previews (modern-web-guidance compliant) ──
+        const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+        const canHoverPointer = window.matchMedia('(hover: hover)').matches;
+        const supportsMediaLazy = Object.hasOwn(HTMLMediaElement.prototype, 'loading');
+
+        const ensureVideoLoaded = video => {
+          if (!video || video.dataset.loaded === '1') return;
+          const srcEl = video.querySelector('source[data-src]');
+          if (srcEl && srcEl.dataset.src) {
+            srcEl.src = srcEl.dataset.src;
+          }
+          video.dataset.loaded = '1';
+          video.load();
+        };
+
+        const setPinUi = (btn, pinned) => {
+          if (!btn) return;
+          btn.setAttribute('aria-pressed', pinned ? 'true' : 'false');
+          const icon = btn.querySelector('i');
+          if (icon) {
+            icon.classList.toggle('fa-play', !pinned);
+            icon.classList.toggle('fa-pause', pinned);
+          }
+        };
+
+        const startVideoPlayback = video => {
+          if (!video) return;
+          ensureVideoLoaded(video);
+          const playPromise = video.play();
+          if (playPromise && typeof playPromise.catch === 'function') {
+            playPromise.catch(() => {});
+          }
+        };
+
+        const stopVideoPreview = box => {
+          const video = box.querySelector('.product-media-video');
+          const btn = box.querySelector('.product-media-toggle');
+          if (video) video.pause();
+          box.classList.remove('is-hovered', 'is-playing');
+          box.dataset.pinned = '0';
+          setPinUi(btn, false);
+        };
+
+        const videoObserver = new IntersectionObserver(
+          entries => {
+            entries.forEach(entry => {
+              const box = entry.target;
+              if (!entry.isIntersecting && (box.classList.contains('is-playing') || box.classList.contains('is-hovered'))) {
+                stopVideoPreview(box);
+              }
+              if (entry.isIntersecting && !supportsMediaLazy && !reducedMotionQuery.matches) {
+                box.dataset.nearViewport = '1';
+              }
+            });
+          },
+          { rootMargin: '120px 0px', threshold: 0.05 }
+        );
+
+        document.querySelectorAll('.product-media[data-video-card]').forEach(box => {
+          videoObserver.observe(box);
+          const card = box.closest('.product-card');
+          const video = box.querySelector('.product-media-video');
+          const btn = box.querySelector('.product-media-toggle');
+
+          if (card && canHoverPointer) {
+            card.addEventListener('pointerenter', e => {
+              if (e.pointerType !== 'mouse' || reducedMotionQuery.matches || box.dataset.manualPaused === '1') return;
+              box.classList.add('is-hovered');
+              startVideoPlayback(video);
+            });
+            card.addEventListener('pointerleave', e => {
+              if (e.pointerType !== 'mouse') return;
+              box.dataset.manualPaused = '0';
+              box.classList.remove('is-hovered');
+              if (box.dataset.pinned !== '1' && video) {
+                video.pause();
+              }
+            });
+          }
+
+          if (btn) {
+            btn.addEventListener('click', e => {
+              e.preventDefault();
+              e.stopPropagation();
+              const isPinned = box.dataset.pinned === '1';
+              if (isPinned) {
+                box.dataset.manualPaused = '1';
+                stopVideoPreview(box);
+              } else {
+                box.dataset.manualPaused = '0';
+                box.dataset.pinned = '1';
+                box.classList.add('is-playing');
+                setPinUi(btn, true);
+                startVideoPlayback(video);
+              }
+            });
+          }
+        });
 
       });
     </script>
