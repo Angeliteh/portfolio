@@ -7,7 +7,6 @@
       name="description"
       content="Forensic Data Extractor Suite — Desktop application for court-admissible digital evidence acquisition. SHA-256 integrity, ADB, Playwright. Case study by Angel Espinoza."
     />
-    <meta name="description" content="Forensic Suite · Angel Espinoza - Caso de estudio de ingeniería de software por Angel Espinoza.">
     <title>Forensic Suite · Angel Espinoza</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -436,20 +435,6 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-i18next/1.2.1/jquery-i18next.min.js"></script>
     <script src="../assets/js/i18n-config.js"></script>
     <script src="../assets/js/language-switcher.js"></script>
-
-    <!-- Tabs logic -->
-    <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      document.querySelectorAll('.demo-tab-btn').forEach(btn => {
-        btn.addEventListener('click', function () {
-          document.querySelectorAll('.demo-tab-btn').forEach(b => b.classList.remove('active'));
-          document.querySelectorAll('.demo-tab-pane').forEach(p => p.classList.remove('active'));
-          this.classList.add('active');
-          const pane = document.getElementById('tab-' + this.dataset.tab);
-          if (pane) pane.classList.add('active');
-        });
-      });
-    });
-    </script>
+    <script src="../assets/js/project-detail.js"></script>
   </body>
 </html>

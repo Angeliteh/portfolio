@@ -84,8 +84,7 @@ class TemplateLoader {
           console.log('Navegando a sección:', section, 'Elemento encontrado:', !!targetSection, 'jQuery disponible:', !!window.jQuery);
 
           if (targetSection && window.jQuery) {
-            // Prevenir comportamiento por defecto
-            event.preventDefault();
+            e.preventDefault();
 
             // Usar jQuery para la animación suave - scrollbar normal
             window.jQuery('html, body').stop(true, false).animate({

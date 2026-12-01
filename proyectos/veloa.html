@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Veloa (Nexo) — Self-service SaaS for interactive digital event invitations, QR passes, and WhatsApp RSVP built with React, Python, PostgreSQL, and Stripe."
+    />
+    <title>Veloa (Nexo) · Angel Espinoza</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/fontawesome.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="stylesheet" href="../assets/css/portfolio.css" />
+    <link rel="stylesheet" href="../assets/css/project.css" />
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  </head>
+
+  <body class="project-page">
+    <div id="page-wraper">
+      <div id="sidebar-container"></div>
+
+      <main id="main-content">
+
+        <div class="proj-hero">
+          <div class="container">
+
+            <a href="../index.html" class="proj-hero-back">
+              <i class="fas fa-arrow-left"></i> <span data-i18n="veloaProject.navigation.backToPortfolio">Volver al portafolio</span>
+            </a>
+
+            <div class="proj-hero-meta">
+              <span class="proj-category-badge blue" data-i18n="veloaProject.badges.saas">SaaS B2C</span>
+              <span class="proj-category-badge purple" data-i18n="veloaProject.badges.rsvp">Invitaciones &amp; RSVP</span>
+              <span class="proj-category-badge green" data-i18n="veloaProject.badges.live">Activo en producción</span>
+            </div>
+
+            <h1 class="proj-hero-title">Veloa (Nexo)</h1>
+
+            <p class="proj-hero-tagline" data-i18n="veloaProject.subtitle">
+              SaaS autoservicio en producción (~13 clientes reales) para crear invitaciones digitales interactivas con editor visual en vivo, pases QR por invitado, mapa GPS y confirmación de asistencia vía WhatsApp.
+            </p>
+
+            <div class="proj-hero-actions">
+              <a href="https://invitaciones-digitales-r.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                <i class="fas fa-external-link-alt"></i> <span data-i18n="veloaProject.actions.visitSite">Ver sitio en vivo</span>
+              </a>
+              <a href="../index.html#section2" class="btn-secondary" data-i18n="veloaProject.actions.allProducts">← Todos los productos</a>
+            </div>
+
+            <div class="proj-meta-row">
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="veloaProject.meta.typeLabel">Tipo</div>
+                <div class="proj-meta-value" data-i18n="veloaProject.meta.typeValue">SaaS autoservicio</div>
+              </div>
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="veloaProject.meta.statusLabel">Estado</div>
+                <div class="proj-meta-value" data-i18n="veloaProject.meta.statusValue">✦ Activo (~13 clientes)</div>
+              </div>
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="veloaProject.meta.monetizationLabel">Monetización</div>
+                <div class="proj-meta-value" data-i18n="veloaProject.meta.monetizationValue">Pago único · Stripe</div>
+              </div>
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="veloaProject.meta.builtByLabel">Construido por</div>
+                <div class="proj-meta-value" data-i18n="veloaProject.meta.builtByValue">Solo, end to end</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="proj-content">
+          <div class="container">
+            <div class="proj-content-grid">
+
+              <div class="proj-main">
+
+                <!-- Screenshot carousel -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="veloaProject.sections.screenshots">Capturas del producto</div>
+
+                  <div class="proj-carousel-wrap" id="proj-carousel">
+                    <div class="carousel-container">
+                      <button type="button" class="carousel-fullscreen-btn" id="fs-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
+                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">1</span></div>
+
+                      <div class="carousel-slides count-1" id="carousel-slides">
+                        <div class="carousel-slide">
+                          <img src="../assets/images/products/veloa.png" alt="Landing y editor interactivo de invitaciones digitales Veloa (Nexo)" width="1440" height="900" loading="lazy" />
+                        </div>
+                      </div>
+
+                      <button type="button" class="carousel-btn prev" id="car-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+                      <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-indicators-row" id="car-dots"></div>
+                  </div>
+                </div>
+
+                <!-- Live product tabs -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="veloaProject.sections.liveProduct">Plataforma en vivo</div>
+
+                  <div class="demo-tabs-wrap">
+                    <div class="demo-tabs-header">
+                      <button type="button" class="demo-tab-btn active" data-tab="live">
+                        <i class="fas fa-globe"></i> <span data-i18n="veloaProject.tabs.live">Sitio en vivo</span>
+                      </button>
+                      <button type="button" class="demo-tab-btn" data-tab="features">
+                        <i class="fas fa-qrcode"></i> <span data-i18n="veloaProject.tabs.features">Experiencia del invitado</span>
+                      </button>
+                    </div>
+
+                    <div class="demo-tab-pane active" id="tab-live">
+                      <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:12px;">
+                        <div style="font-size:13px;color:var(--text-muted);" data-i18n="veloaProject.liveCard.description">
+                          Veloa (Nexo) opera en producción con plantillas editoriales listas para bodas, XV años y eventos corporativos, permitiendo personalizar borradores gratis antes del pago único en Stripe.
+                        </div>
+                        <a href="https://invitaciones-digitales-r.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:fit-content;">
+                          <i class="fas fa-external-link-alt"></i> <span data-i18n="veloaProject.liveCard.openDemo">Abrir invitaciones-digitales-r.vercel.app</span>
+                        </a>
+                      </div>
+                    </div>
+
+                    <div class="demo-tab-pane" id="tab-features">
+                      <div style="display:flex;flex-direction:column;gap:12px;">
+                        <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="veloaProject.guestGuide.title">De la creación al control de acceso en el evento</h3>
+                        <p style="font-size:13px;color:var(--text-muted);line-height:1.7;margin:0;" data-i18n="veloaProject.guestGuide.desc">
+                          Cada invitación publicada cuenta con URL propia, galerías animadas, enlaces a Google Maps, mesa de regalos, generación de pases QR por familia y confirmación automática con reporte directo en panel y WhatsApp.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="veloaProject.problem.title">El problema</div>
+                  <h3 data-i18n="veloaProject.problem.heading">Las invitaciones tradicionales dependen de agencias lentas y PDFs estáticos.</h3>
+                  <p data-i18n="veloaProject.problem.p1">
+                    Quienes organizan eventos pagan precios altos por cambios menores en invitaciones web artesanales o terminan enviando imágenes estáticas sin control de confirmaciones ni pases de acceso reales.
+                  </p>
+                  <p data-i18n="veloaProject.problem.p2">
+                    Construí un editor visual autoservicio para que cualquier organizador arme, pruebe y publique su invitación completa en minutos y controle su lista de invitados en tiempo real.
+                  </p>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="veloaProject.architecture.title">Arquitectura SaaS</div>
+                  <h3 data-i18n="veloaProject.architecture.heading">Frontend interactivo en React + backend Python serverless en Vercel.</h3>
+
+                  <div class="arch-block">
+                    <pre>
+<span class="blue">React Visual Customizer</span>  Templates + Live Drafts
+    └─ Instant theme editor, countdowns, maps &amp; galleries
+    └─ Per-guest RSVP flow &amp; personalized QR badges
+
+<span class="purple">Serverless Python API</span>  Vercel Functions
+    └─ Auth, tenant slug routing &amp; attendance CRUD
+    └─ Stripe Checkout sessions + webhook unlock
+
+<span class="accent">Neon PostgreSQL + Cloudinary</span>  Persistence &amp; Media
+    └─ Relational event/guest data + CDN WebP optimization</pre>
+                  </div>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="veloaProject.pipeline.title">Flujo de usuario</div>
+                  <div class="workflow-steps">
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">01</div>
+                      <div class="workflow-step-icon"><i class="fas fa-palette"></i></div>
+                      <h4 data-i18n="veloaProject.pipeline.steps.design.title">Plantilla</h4>
+                      <p data-i18n="veloaProject.pipeline.steps.design.desc">Elige diseño editorial e identidad del evento.</p>
+                    </div>
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">02</div>
+                      <div class="workflow-step-icon"><i class="fas fa-sliders-h"></i></div>
+                      <h4 data-i18n="veloaProject.pipeline.steps.customize.title">Editor en vivo</h4>
+                      <p data-i18n="veloaProject.pipeline.steps.customize.desc">Carga fotos, mapa GPS, itinerario y borradores.</p>
+                    </div>
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">03</div>
+                      <div class="workflow-step-icon"><i class="fas fa-credit-card"></i></div>
+                      <h4 data-i18n="veloaProject.pipeline.steps.publish.title">Checkout Stripe</h4>
+                      <p data-i18n="veloaProject.pipeline.steps.publish.desc">Pago único para desbloquear dominio y pases QR.</p>
+                    </div>
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">04</div>
+                      <div class="workflow-step-icon"><i class="fas fa-check-double"></i></div>
+                      <h4 data-i18n="veloaProject.pipeline.steps.rsvp.title">RSVP &amp; QR</h4>
+                      <p data-i18n="veloaProject.pipeline.steps.rsvp.desc">Confirmación por WhatsApp y control de asistencia.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="veloaProject.challenges.title">Desafíos técnicos y soluciones</div>
+
+                  <div class="challenges-list">
+                    <div class="challenge-card">
+                      <div class="challenge-header">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h4 data-i18n="veloaProject.challenges.items.media.title">Carga pesada de galerías en redes móviles</h4>
+                      </div>
+                      <div class="challenge-body">
+                        <div class="challenge-problem">
+                          <span class="challenge-label" data-i18n="veloaProject.challenges.problemLabel">Problema</span>
+                          <p data-i18n="veloaProject.challenges.items.media.problem">Los clientes suben fotografías pesadas sin comprimir que arruinan la apertura de la invitación en celulares con datos móviles.</p>
+                        </div>
+                        <div class="challenge-solution">
+                          <span class="challenge-label" data-i18n="veloaProject.challenges.solutionLabel">Solución</span>
+                          <p data-i18n="veloaProject.challenges.items.media.solution">Pipeline de subida directo a Cloudinary con transformación automática a formato óptimo y entregas vía CDN.</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="challenge-card">
+                      <div class="challenge-header">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h4 data-i18n="veloaProject.challenges.items.guests.title">Confirmaciones ambiguas y control de pases</h4>
+                      </div>
+                      <div class="challenge-body">
+                        <div class="challenge-problem">
+                          <span class="challenge-label" data-i18n="veloaProject.challenges.problemLabel">Problema</span>
+                          <p data-i18n="veloaProject.challenges.items.guests.problem">En eventos con cientos de invitados es común perder el conteo exacto de lugares confirmados por familia.</p>
+                        </div>
+                        <div class="challenge-solution">
+                          <span class="challenge-label" data-i18n="veloaProject.challenges.solutionLabel">Solución</span>
+                          <p data-i18n="veloaProject.challenges.items.guests.solution">Registro relacional en Neon PostgreSQL con cupo asignado, confirmación sincronizada con WhatsApp y pase QR individual por invitado.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Project navigation -->
+                <div class="proj-navigation">
+                  <a href="capri-ai.html" class="proj-nav-link">
+                    <i class="fas fa-arrow-left"></i>
+                    <div><span class="proj-nav-label" data-i18n="veloaProject.navigation.previousProduct">Producto anterior</span><span data-i18n="veloaProject.navigation.previousProductName">Capri AI</span></div>
+                  </a>
+                  <a href="massmsg.html" class="proj-nav-link next">
+                    <i class="fas fa-arrow-right"></i>
+                    <div><span class="proj-nav-label" data-i18n="veloaProject.navigation.nextProduct">Siguiente producto</span><span data-i18n="veloaProject.navigation.nextProductName">MassMSG</span></div>
+                  </a>
+                </div>
+
+              </div>
+
+              <aside class="proj-sidebar">
+
+                <div class="sidebar-widget cta-widget">
+                  <div class="sidebar-widget-title" data-i18n="veloaProject.sidebar.tryIt">Explorar plataforma</div>
+                  <a href="https://invitaciones-digitales-r.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    <i class="fas fa-external-link-alt"></i> <span data-i18n="veloaProject.actions.visitSite">Ver sitio en vivo</span>
+                  </a>
+                </div>
+
+                <div class="sidebar-widget">
+                  <div class="sidebar-widget-title" data-i18n="veloaProject.sidebar.techStack">Tech Stack</div>
+                  <div class="stack-list">
+                    <div class="stack-row"><span class="label" data-i18n="veloaProject.sidebar.stack.frontend">Frontend</span><span class="value">React · Vite</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="veloaProject.sidebar.stack.backend">Backend</span><span class="value">Python · Vercel</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="veloaProject.sidebar.stack.database">Base de datos</span><span class="value">Neon PostgreSQL</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="veloaProject.sidebar.stack.payments">Pagos</span><span class="value">Stripe Checkout</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="veloaProject.sidebar.stack.media">Media CDN</span><span class="value">Cloudinary</span></div>
+                  </div>
+                </div>
+
+                <div class="sidebar-widget">
+                  <div class="sidebar-widget-title" data-i18n="veloaProject.sidebar.keyFacts">Datos clave</div>
+                  <div class="metric-list">
+                    <div class="metric-row">
+                      <div class="metric-label" data-i18n="veloaProject.sidebar.facts.clients">Tracción real</div>
+                      <div class="metric-value" data-i18n="veloaProject.sidebar.facts.clientsValue">~13 clientes activos</div>
+                    </div>
+                    <div class="metric-row">
+                      <div class="metric-label" data-i18n="veloaProject.sidebar.facts.rsvp">Confirmación</div>
+                      <div class="metric-value" data-i18n="veloaProject.sidebar.facts.rsvpValue">WhatsApp + QR Pass</div>
+                    </div>
+                    <div class="metric-row">
+                      <div class="metric-label" data-i18n="veloaProject.sidebar.facts.billing">Modelo</div>
+                      <div class="metric-value" data-i18n="veloaProject.sidebar.facts.billingValue">Pago único Stripe</div>
+                    </div>
+                  </div>
+                </div>
+
+              </aside>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div class="container">
+            <p>Angel Espinoza &nbsp;·&nbsp; <a href="../index.html" data-i18n="veloaProject.footer.portfolio">Portafolio</a></p>
+          </div>
+        </footer>
+
+      </main>
+    </div>
+
+    <div class="carousel-modal" id="carousel-modal">
+      <button type="button" class="carousel-modal-close" id="modal-close" aria-label="Close modal"><i class="fas fa-times"></i></button>
+      <button type="button" class="carousel-modal-nav carousel-modal-prev" id="modal-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+      <button type="button" class="carousel-modal-nav carousel-modal-next" id="modal-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+      <div class="carousel-modal-counter"><span id="modal-cur">1</span> / <span id="modal-tot">1</span></div>
+      <img loading="lazy" id="modal-img" src="" alt="" />
+    </div>
+
+    <script src="../vendor/jquery/jquery.min.js"></script>
+    <script src="../assets/js/template-loader.js"></script>
+    <script>
+      $(document).ready(function () {
+        $.easing.easeInOutCubic = function (x, t, b, c, d) {
+          if ((t /= d / 2) < 1) return (c / 2) * t * t * t + b;
+          return (c / 2) * ((t -= 2) * t * t + 2) + b;
+        };
+      });
+      document.addEventListener('DOMContentLoaded', async function () {
+        try { TemplateLoader.updateCSSPaths(); await TemplateLoader.loadSidebar(); } catch (e) { console.error(e); }
+      });
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/i18next/22.4.9/i18next.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/i18next-http-backend/2.1.1/i18nextHttpBackend.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-i18next/1.2.1/jquery-i18next.min.js"></script>
+    <script src="../assets/js/i18n-config.js"></script>
+    <script src="../assets/js/language-switcher.js"></script>
+    <script src="../assets/js/project-detail.js"></script>
+  </body>
+</html>

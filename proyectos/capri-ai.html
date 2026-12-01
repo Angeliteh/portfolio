@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Capri AI — Local Windows desktop AI assistant with voice wake-word, Whisper STT, Playwright browser control, and MCP/tool orchestration. Case study by Angel Espinoza."
+    />
+    <title>Capri AI · Angel Espinoza</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/fontawesome.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="stylesheet" href="../assets/css/portfolio.css" />
+    <link rel="stylesheet" href="../assets/css/project.css" />
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  </head>
+
+  <body class="project-page">
+    <div id="page-wraper">
+      <div id="sidebar-container"></div>
+
+      <main id="main-content">
+
+        <div class="proj-hero">
+          <div class="container">
+
+            <a href="../index.html" class="proj-hero-back">
+              <i class="fas fa-arrow-left"></i> <span data-i18n="capriProject.navigation.backToPortfolio">Volver al portafolio</span>
+            </a>
+
+            <div class="proj-hero-meta">
+              <span class="proj-category-badge orange" data-i18n="capriProject.badges.desktop">Asistente de escritorio</span>
+              <span class="proj-category-badge purple" data-i18n="capriProject.badges.voice">Voz y visión</span>
+              <span class="proj-category-badge green" data-i18n="capriProject.badges.tools">Tool Calling &amp; OS</span>
+            </div>
+
+            <h1 class="proj-hero-title">Capri AI</h1>
+
+            <p class="proj-hero-tagline" data-i18n="capriProject.subtitle">
+              Agente de escritorio local para Windows que integra reconocimiento de voz en tiempo real, memoria persistente y ejecución autónoma de herramientas sobre ventanas, archivos y navegador.
+            </p>
+
+            <div class="proj-hero-actions">
+              <a href="../index.html#section2" class="btn-secondary" data-i18n="capriProject.actions.allProducts">← Todos los productos</a>
+            </div>
+
+            <div class="proj-meta-row">
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="capriProject.meta.typeLabel">Tipo</div>
+                <div class="proj-meta-value" data-i18n="capriProject.meta.typeValue">Desktop AI Agent</div>
+              </div>
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="capriProject.meta.statusLabel">Estado</div>
+                <div class="proj-meta-value" data-i18n="capriProject.meta.statusValue">✦ Escritorio local</div>
+              </div>
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="capriProject.meta.voiceLabel">Audio</div>
+                <div class="proj-meta-value" data-i18n="capriProject.meta.voiceValue">Whisper · VAD · TTS</div>
+              </div>
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="capriProject.meta.builtByLabel">Construido por</div>
+                <div class="proj-meta-value" data-i18n="capriProject.meta.builtByValue">Solo, end to end</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="proj-content">
+          <div class="container">
+            <div class="proj-content-grid">
+
+              <div class="proj-main">
+
+                <!-- Screenshot carousel -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="capriProject.sections.screenshots">Capturas del producto</div>
+
+                  <div class="proj-carousel-wrap" id="proj-carousel">
+                    <div class="carousel-container">
+                      <button type="button" class="carousel-fullscreen-btn" id="fs-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
+                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">1</span></div>
+
+                      <div class="carousel-slides count-1" id="carousel-slides">
+                        <div class="carousel-slide">
+                          <img src="../assets/images/products/capri-ai.png" alt="Widget de escritorio Capri AI con configuración de voz, modelos y memoria" width="380" height="700" loading="lazy" />
+                        </div>
+                      </div>
+
+                      <button type="button" class="carousel-btn prev" id="car-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+                      <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-indicators-row" id="car-dots"></div>
+                  </div>
+                </div>
+
+                <!-- Capabilities tabs -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="capriProject.sections.capabilities">Capacidades y módulos</div>
+
+                  <div class="demo-tabs-wrap">
+                    <div class="demo-tabs-header">
+                      <button type="button" class="demo-tab-btn active" data-tab="voice">
+                        <i class="fas fa-microphone-alt"></i> <span data-i18n="capriProject.tabs.voice">Flujo de voz</span>
+                      </button>
+                      <button type="button" class="demo-tab-btn" data-tab="tools">
+                        <i class="fas fa-terminal"></i> <span data-i18n="capriProject.tabs.tools">Herramientas OS y web</span>
+                      </button>
+                    </div>
+
+                    <div class="demo-tab-pane active" id="tab-voice">
+                      <div style="display:flex;flex-direction:column;gap:12px;">
+                        <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="capriProject.voiceGuide.title">Audio bidireccional con detección de actividad vocal</h3>
+                        <p style="font-size:13px;color:var(--text-muted);line-height:1.7;margin:0;" data-i18n="capriProject.voiceGuide.desc">
+                          Detecta activación por voz mediante VAD local sin saturar CPU, transcribe comandos con Whisper, decide si responde directo o invoca herramientas del sistema y reproduce la respuesta por síntesis TTS local con mínima latencia.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="demo-tab-pane" id="tab-tools">
+                      <div style="display:flex;flex-direction:column;gap:12px;">
+                        <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="capriProject.toolsGuide.title">Control real sobre aplicaciones, navegador y contexto</h3>
+                        <p style="font-size:13px;color:var(--text-muted);line-height:1.7;margin:0;" data-i18n="capriProject.toolsGuide.desc">
+                          Expone herramientas tipadas para abrir apps, gestionar ventanas y pestañas, leer pantalla, tomar notas, programar recordatorios y consultar historial persistente en SQLite según el perfil activo del usuario.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="capriProject.problem.title">El problema</div>
+                  <h3 data-i18n="capriProject.problem.heading">Los asistentes web no ven tu pantalla ni pueden operar tu equipo local.</h3>
+                  <p data-i18n="capriProject.problem.p1">
+                    Cambiar de pestaña para copiar texto a un chat web corta el flujo de trabajo. Además, los asistentes de voz integrados en sistemas operativos suelen quedar limitados a comandos rígidos sin razonamiento real ni memoria del contexto diario.
+                  </p>
+                  <p data-i18n="capriProject.problem.p2">
+                    Capri AI nació como un widget liviano en primer plano capaz de escuchar, entender contexto, recordar tareas y ejecutar acciones reales directamente en Windows.
+                  </p>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="capriProject.architecture.title">Arquitectura híbrida</div>
+                  <h3 data-i18n="capriProject.architecture.heading">Shell Electron ligero + servidor FastAPI local con herramientas desacopladas.</h3>
+
+                  <div class="arch-block">
+                    <pre>
+<span class="orange">Electron Widget UI</span>  Floating Desktop Overlay
+    └─ Mic capture + WebRTC/VAD trigger + push-to-talk
+    └─ Real-time status, tool logs &amp; model selector
+
+<span class="blue">FastAPI Agent Core</span>  Local Orchestrator (:8000)
+    └─ Whisper STT  → transcripts user voice command
+    └─ Multi-LLM Router → selects local/cloud provider
+    └─ SQLite Memory → recalls notes, reminders &amp; state
+
+<span class="accent">Tool Execution Layer</span>  OS + Browser Actions
+    └─ Window/app management &amp; screen capture
+    └─ Playwright browser click/type/scroll workflows
+    └─ Local Neural TTS → instant spoken reply</pre>
+                  </div>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="capriProject.pipeline.title">Ciclo de ejecución</div>
+                  <div class="workflow-steps">
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">01</div>
+                      <div class="workflow-step-icon"><i class="fas fa-microphone"></i></div>
+                      <h4 data-i18n="capriProject.pipeline.steps.listen.title">Detección VAD</h4>
+                      <p data-i18n="capriProject.pipeline.steps.listen.desc">Escucha activa ligera hasta detectar voz humana.</p>
+                    </div>
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">02</div>
+                      <div class="workflow-step-icon"><i class="fas fa-wave-square"></i></div>
+                      <h4 data-i18n="capriProject.pipeline.steps.stt.title">Whisper STT</h4>
+                      <p data-i18n="capriProject.pipeline.steps.stt.desc">Convierte voz a texto limpio con soporte bilingüe.</p>
+                    </div>
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">03</div>
+                      <div class="workflow-step-icon"><i class="fas fa-tools"></i></div>
+                      <h4 data-i18n="capriProject.pipeline.steps.reason.title">Tool Calling</h4>
+                      <p data-i18n="capriProject.pipeline.steps.reason.desc">Elige memoria SQLite, ventana OS o Playwright web.</p>
+                    </div>
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">04</div>
+                      <div class="workflow-step-icon"><i class="fas fa-volume-up"></i></div>
+                      <h4 data-i18n="capriProject.pipeline.steps.speak.title">Respuesta TTS</h4>
+                      <p data-i18n="capriProject.pipeline.steps.speak.desc">Sintetiza audio claro al instante en escritorio.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="capriProject.challenges.title">Desafíos técnicos y soluciones</div>
+
+                  <div class="challenges-list">
+                    <div class="challenge-card">
+                      <div class="challenge-header">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h4 data-i18n="capriProject.challenges.items.latency.title">Latencia percibida entre hablar y obtener acción</h4>
+                      </div>
+                      <div class="challenge-body">
+                        <div class="challenge-problem">
+                          <span class="challenge-label" data-i18n="capriProject.challenges.problemLabel">Problema</span>
+                          <p data-i18n="capriProject.challenges.items.latency.problem">Encadenar grabación completa, transcripción pesada, LLM remoto y TTS vuelve lenta cualquier interacción de escritorio.</p>
+                        </div>
+                        <div class="challenge-solution">
+                          <span class="challenge-label" data-i18n="capriProject.challenges.solutionLabel">Solución</span>
+                          <p data-i18n="capriProject.challenges.items.latency.solution">Enrutamiento híbrido con VAD temprano, modelos seleccionables por tarea y caché de herramientas locales en FastAPI + SQLite.</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="challenge-card">
+                      <div class="challenge-header">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h4 data-i18n="capriProject.challenges.items.privacy.title">Dependencia de nube para datos y memoria personal</h4>
+                      </div>
+                      <div class="challenge-body">
+                        <div class="challenge-problem">
+                          <span class="challenge-label" data-i18n="capriProject.challenges.problemLabel">Problema</span>
+                          <p data-i18n="capriProject.challenges.items.privacy.problem">Subir notas, recordatorios y estado del equipo a servidores de terceros compromete privacidad y añade costo recurrente.</p>
+                        </div>
+                        <div class="challenge-solution">
+                          <span class="challenge-label" data-i18n="capriProject.challenges.solutionLabel">Solución</span>
+                          <p data-i18n="capriProject.challenges.items.privacy.solution">Persistencia 100% local en SQLite y opción de modelos locales o cloud configurables directamente desde la interfaz.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Project navigation -->
+                <div class="proj-navigation">
+                  <a href="viostudio.html" class="proj-nav-link">
+                    <i class="fas fa-arrow-left"></i>
+                    <div><span class="proj-nav-label" data-i18n="capriProject.navigation.previousProduct">Producto anterior</span><span data-i18n="capriProject.navigation.previousProductName">VioStudio</span></div>
+                  </a>
+                  <a href="veloa.html" class="proj-nav-link next">
+                    <i class="fas fa-arrow-right"></i>
+                    <div><span class="proj-nav-label" data-i18n="capriProject.navigation.nextProduct">Siguiente producto</span><span data-i18n="capriProject.navigation.nextProductName">Veloa (Nexo)</span></div>
+                  </a>
+                </div>
+
+              </div>
+
+              <aside class="proj-sidebar">
+
+                <div class="sidebar-widget">
+                  <div class="sidebar-widget-title" data-i18n="capriProject.sidebar.techStack">Tech Stack</div>
+                  <div class="stack-list">
+                    <div class="stack-row"><span class="label" data-i18n="capriProject.sidebar.stack.shell">Shell UI</span><span class="value">Electron · JS/CSS</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="capriProject.sidebar.stack.backend">Backend</span><span class="value">FastAPI · Python</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="capriProject.sidebar.stack.audio">Voz</span><span class="value">Whisper · VAD · TTS</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="capriProject.sidebar.stack.automation">Browser</span><span class="value">Playwright (CDP)</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="capriProject.sidebar.stack.memory">Memoria</span><span class="value">SQLite</span></div>
+                  </div>
+                </div>
+
+                <div class="sidebar-widget">
+                  <div class="sidebar-widget-title" data-i18n="capriProject.sidebar.keyFacts">Datos clave</div>
+                  <div class="metric-list">
+                    <div class="metric-row">
+                      <div class="metric-label" data-i18n="capriProject.sidebar.facts.mode">Ejecución</div>
+                      <div class="metric-value" data-i18n="capriProject.sidebar.facts.modeValue">Local + Híbrido</div>
+                    </div>
+                    <div class="metric-row">
+                      <div class="metric-label" data-i18n="capriProject.sidebar.facts.memory">Estado persistente</div>
+                      <div class="metric-value" data-i18n="capriProject.sidebar.facts.memoryValue">SQLite local</div>
+                    </div>
+                    <div class="metric-row">
+                      <div class="metric-label" data-i18n="capriProject.sidebar.facts.platform">Sistema objetivo</div>
+                      <div class="metric-value">Windows Desktop</div>
+                    </div>
+                  </div>
+                </div>
+
+              </aside>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div class="container">
+            <p>Angel Espinoza &nbsp;·&nbsp; <a href="../index.html" data-i18n="capriProject.footer.portfolio">Portafolio</a></p>
+          </div>
+        </footer>
+
+      </main>
+    </div>
+
+    <div class="carousel-modal" id="carousel-modal">
+      <button type="button" class="carousel-modal-close" id="modal-close" aria-label="Close modal"><i class="fas fa-times"></i></button>
+      <button type="button" class="carousel-modal-nav carousel-modal-prev" id="modal-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+      <button type="button" class="carousel-modal-nav carousel-modal-next" id="modal-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+      <div class="carousel-modal-counter"><span id="modal-cur">1</span> / <span id="modal-tot">1</span></div>
+      <img loading="lazy" id="modal-img" src="" alt="" />
+    </div>
+
+    <script src="../vendor/jquery/jquery.min.js"></script>
+    <script src="../assets/js/template-loader.js"></script>
+    <script>
+      $(document).ready(function () {
+        $.easing.easeInOutCubic = function (x, t, b, c, d) {
+          if ((t /= d / 2) < 1) return (c / 2) * t * t * t + b;
+          return (c / 2) * ((t -= 2) * t * t + 2) + b;
+        };
+      });
+      document.addEventListener('DOMContentLoaded', async function () {
+        try { TemplateLoader.updateCSSPaths(); await TemplateLoader.loadSidebar(); } catch (e) { console.error(e); }
+      });
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/i18next/22.4.9/i18next.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/i18next-http-backend/2.1.1/i18nextHttpBackend.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-i18next/1.2.1/jquery-i18next.min.js"></script>
+    <script src="../assets/js/i18n-config.js"></script>
+    <script src="../assets/js/language-switcher.js"></script>
+    <script src="../assets/js/project-detail.js"></script>
+  </body>
+</html>

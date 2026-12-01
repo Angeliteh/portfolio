@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="VioStudio (AdsRemotion) — Programmatic video rendering engine built with React, Remotion, TypeScript, FFmpeg, and neural TTS. Case study by Angel Espinoza."
+    />
+    <title>VioStudio (AdsRemotion) · Angel Espinoza</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/fontawesome.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="stylesheet" href="../assets/css/portfolio.css" />
+    <link rel="stylesheet" href="../assets/css/project.css" />
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  </head>
+
+  <body class="project-page">
+    <div id="page-wraper">
+      <div id="sidebar-container"></div>
+
+      <main id="main-content">
+
+        <div class="proj-hero">
+          <div class="container">
+
+            <a href="../index.html" class="proj-hero-back">
+              <i class="fas fa-arrow-left"></i> <span data-i18n="viostudioProject.navigation.backToPortfolio">Volver al portafolio</span>
+            </a>
+
+            <div class="proj-hero-meta">
+              <span class="proj-category-badge blue" data-i18n="viostudioProject.badges.engine">Video programático</span>
+              <span class="proj-category-badge purple" data-i18n="viostudioProject.badges.remotion">React + Remotion</span>
+              <span class="proj-category-badge green" data-i18n="viostudioProject.badges.live">Activo en producción</span>
+            </div>
+
+            <h1 class="proj-hero-title">VioStudio (AdsRemotion)</h1>
+
+            <p class="proj-hero-tagline" data-i18n="viostudioProject.subtitle">
+              Estudio programático de video en React, Remotion y FFmpeg que produce anuncios verticales 1080×1920 a 60 fps con guiones generados por LLM, locución TTS sincronizada y subtítulos dinámicos sin edición manual cuadro a cuadro.
+            </p>
+
+            <div class="proj-hero-actions">
+              <a href="../index.html#section2" class="btn-secondary" data-i18n="viostudioProject.actions.allProducts">← Todos los productos</a>
+            </div>
+
+            <div class="proj-meta-row">
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="viostudioProject.meta.typeLabel">Tipo</div>
+                <div class="proj-meta-value" data-i18n="viostudioProject.meta.typeValue">Motor de video IA</div>
+              </div>
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="viostudioProject.meta.statusLabel">Estado</div>
+                <div class="proj-meta-value" data-i18n="viostudioProject.meta.statusValue">✦ Activo</div>
+              </div>
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="viostudioProject.meta.outputLabel">Salida</div>
+                <div class="proj-meta-value" data-i18n="viostudioProject.meta.outputValue">1080×1920 · 60 fps</div>
+              </div>
+              <div class="proj-meta-item">
+                <div class="proj-meta-label" data-i18n="viostudioProject.meta.builtByLabel">Construido por</div>
+                <div class="proj-meta-value" data-i18n="viostudioProject.meta.builtByValue">Solo, end to end</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="proj-content">
+          <div class="container">
+            <div class="proj-content-grid">
+
+              <div class="proj-main">
+
+                <!-- Screenshot carousel -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="viostudioProject.sections.screenshots">Capturas del producto</div>
+
+                  <div class="proj-carousel-wrap" id="proj-carousel">
+                    <div class="carousel-container">
+                      <button type="button" class="carousel-fullscreen-btn" id="fs-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
+                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">2</span></div>
+
+                      <div class="carousel-slides count-2" id="carousel-slides">
+                        <div class="carousel-slide">
+                          <img src="../assets/images/products/viostudio-showroom.jpg" alt="Interfaz Showroom de VioStudio para generación de anuncios" loading="lazy" />
+                        </div>
+                        <div class="carousel-slide">
+                          <img src="../assets/images/products/viostudio.jpg" alt="Frame renderizado en Remotion para comercial vertical 1080x1920" width="960" height="540" loading="lazy" />
+                        </div>
+                      </div>
+
+                      <button type="button" class="carousel-btn prev" id="car-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+                      <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-indicators-row" id="car-dots"></div>
+                  </div>
+                </div>
+
+                <!-- Demo video & Pipeline tabs -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="viostudioProject.sections.demo">Demo del producto</div>
+
+                  <div class="demo-tabs-wrap">
+                    <div class="demo-tabs-header">
+                      <button type="button" class="demo-tab-btn active" data-tab="video">
+                        <i class="fas fa-play-circle"></i> <span data-i18n="viostudioProject.tabs.video">Clip de muestra</span>
+                      </button>
+                      <button type="button" class="demo-tab-btn" data-tab="pipeline">
+                        <i class="fas fa-wave-square"></i> <span data-i18n="viostudioProject.tabs.pipeline">Audio y render</span>
+                      </button>
+                    </div>
+
+                    <div class="demo-tab-pane active" id="tab-video">
+                      <div class="demo-video-frame">
+                        <video
+                          controls
+                          muted
+                          loop
+                          playsinline
+                          preload="none"
+                          loading="lazy"
+                          width="960"
+                          height="540"
+                          poster="../assets/images/products/viostudio.jpg"
+                        >
+                          <source src="../assets/media/viostudio-hover.mp4" type="video/mp4" />
+                        </video>
+                      </div>
+                    </div>
+
+                    <div class="demo-tab-pane" id="tab-pipeline">
+                      <div style="display:flex;flex-direction:column;gap:14px;">
+                        <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="viostudioProject.audioGuide.title">Pipeline automatizado de guion a MP4</h3>
+                        <p style="font-size:13px;color:var(--text-muted);line-height:1.7;margin:0;" data-i18n="viostudioProject.audioGuide.desc">
+                          Cada comercial combina escenas React parametrizadas en TypeScript, voces neuronales vía ElevenLabs o Kokoro.js local, alineación de subtítulos palabra por palabra, SFX y ducking automático de música antes de codificar en MP4.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="viostudioProject.problem.title">El problema</div>
+                  <h3 data-i18n="viostudioProject.problem.heading">Editar video comercial en timeline no escala para marketing diario multi-producto.</h3>
+                  <p data-i18n="viostudioProject.problem.p1">
+                    Producir Reels, TikToks y Shorts diarios en inglés y español para múltiples productos SaaS requiere variar hooks, subtítulos, voces en off y UI mockups sin pasar horas moviendo keyframes en Premiere o CapCut.
+                  </p>
+                  <p data-i18n="viostudioProject.problem.p2">
+                    Necesitábamos tratar el video como software declarativo: código versionado, componentes reutilizables y renders reproducibles desde scripts Python y TypeScript.
+                  </p>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="viostudioProject.architecture.title">Arquitectura del motor</div>
+                  <h3 data-i18n="viostudioProject.architecture.heading">Composición declarativa por escenas + audio sincronizado.</h3>
+
+                  <div class="arch-block">
+                    <pre>
+<span class="blue">1. Script &amp; Assets</span>  LLM Copy + Bilingual Props (ES / EN)
+    └─ Product captures, device frames, JSON timings
+
+<span class="purple">2. Neural Audio Pipeline</span>  ElevenLabs / Kokoro.js TTS
+    └─ Word-level timestamps → dynamic captions
+    └─ Auto music ducking + foley SFX transitions
+
+<span class="accent">3. Remotion Scene Engine</span>  React + TypeScript (60 fps)
+    └─ Spring physics, 30° isometric flows, 2.5D UI cards
+    └─ Parameterized templates across SaaS products
+
+<span class="green">4. FFmpeg Mastering</span>  CLI batch encode
+    └─ H.264 1080×1920 vertical reels + WebM/hover micro-clips</pre>
+                  </div>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="viostudioProject.pipeline.title">Flujo de producción</div>
+                  <div class="workflow-steps">
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">01</div>
+                      <div class="workflow-step-icon"><i class="fas fa-pen-nib"></i></div>
+                      <h4 data-i18n="viostudioProject.pipeline.steps.script.title">Guion</h4>
+                      <p data-i18n="viostudioProject.pipeline.steps.script.desc">Estructura hook, problema y CTA en props JSON.</p>
+                    </div>
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">02</div>
+                      <div class="workflow-step-icon"><i class="fas fa-microphone-alt"></i></div>
+                      <h4 data-i18n="viostudioProject.pipeline.steps.voice.title">Locución TTS</h4>
+                      <p data-i18n="viostudioProject.pipeline.steps.voice.desc">Genera voz y timestamps por palabra en ES/EN.</p>
+                    </div>
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">03</div>
+                      <div class="workflow-step-icon"><i class="fas fa-layer-group"></i></div>
+                      <h4 data-i18n="viostudioProject.pipeline.steps.render.title">Escenas React</h4>
+                      <p data-i18n="viostudioProject.pipeline.steps.render.desc">Compone animaciones spring y mockups a 60 fps.</p>
+                    </div>
+                    <div class="workflow-step">
+                      <div class="workflow-step-num">04</div>
+                      <div class="workflow-step-icon"><i class="fas fa-film"></i></div>
+                      <h4 data-i18n="viostudioProject.pipeline.steps.export.title">Export MP4</h4>
+                      <p data-i18n="viostudioProject.pipeline.steps.export.desc">Entrega lista para Reels, TikTok, Shorts y web.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="viostudioProject.challenges.title">Desafíos técnicos y soluciones</div>
+
+                  <div class="challenges-list">
+                    <div class="challenge-card">
+                      <div class="challenge-header">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h4 data-i18n="viostudioProject.challenges.items.sync.title">Desfase entre voz y animaciones visuales</h4>
+                      </div>
+                      <div class="challenge-body">
+                        <div class="challenge-problem">
+                          <span class="challenge-label" data-i18n="viostudioProject.challenges.problemLabel">Problema</span>
+                          <p data-i18n="viostudioProject.challenges.items.sync.problem">Hardcodear frames por escena provoca cortes prematuros o silencios cuando cambia el idioma entre inglés y español.</p>
+                        </div>
+                        <div class="challenge-solution">
+                          <span class="challenge-label" data-i18n="viostudioProject.challenges.solutionLabel">Solución</span>
+                          <p data-i18n="viostudioProject.challenges.items.sync.solution">Duración dinámica calculada desde los metadatos de audio TTS y marcas de tiempo por palabra, adaptando cada escena al habla real.</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="challenge-card">
+                      <div class="challenge-header">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h4 data-i18n="viostudioProject.challenges.items.scale.title">Variantes multi-marca sin duplicar código</h4>
+                      </div>
+                      <div class="challenge-body">
+                        <div class="challenge-problem">
+                          <span class="challenge-label" data-i18n="viostudioProject.challenges.problemLabel">Problema</span>
+                          <p data-i18n="viostudioProject.challenges.items.scale.problem">Cada producto requiere identidad visual distinta (paleta, tipografía, capturas y métricas) en decenas de piezas semanales.</p>
+                        </div>
+                        <div class="challenge-solution">
+                          <span class="challenge-label" data-i18n="viostudioProject.challenges.solutionLabel">Solución</span>
+                          <p data-i18n="viostudioProject.challenges.items.scale.solution">Arquitectura paramétrica por props y componentes base compartidos con Showroom UI para previsualizar antes de renderizar.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="viostudioProject.impact.title">Impacto operativo</div>
+
+                  <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                      <div class="testimonial-header">
+                        <div class="testimonial-avatar"><i class="fas fa-bolt"></i></div>
+                        <div>
+                          <div class="testimonial-name" data-i18n="viostudioProject.impact.cards.speed.name">Creativos programáticos</div>
+                          <div class="testimonial-role" data-i18n="viostudioProject.impact.cards.speed.role">Operación en producción</div>
+                        </div>
+                      </div>
+                      <p class="testimonial-quote">
+                        <span data-i18n="viostudioProject.impact.cards.speed.quote">Genera variaciones completas en inglés y español para CSV Analyst, VioAgents y Veloa desde código versionado y reutilizable.</span>
+                      </p>
+                      <div class="testimonial-metrics">
+                        <span class="metric-badge" data-i18n="viostudioProject.impact.cards.speed.metric1">Bilingüe ES/EN</span>
+                        <span class="metric-badge blue" data-i18n="viostudioProject.impact.cards.speed.metric2">60 fps constantes</span>
+                      </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                      <div class="testimonial-header">
+                        <div class="testimonial-avatar"><i class="fas fa-cubes"></i></div>
+                        <div>
+                          <div class="testimonial-name" data-i18n="viostudioProject.impact.cards.system.name">Motor multi-producto</div>
+                          <div class="testimonial-role" data-i18n="viostudioProject.impact.cards.system.role">Arquitectura modular</div>
+                        </div>
+                      </div>
+                      <p class="testimonial-quote">
+                        <span data-i18n="viostudioProject.impact.cards.system.quote">Permite iterar hooks visuales, diagramas isométricos y subtítulos sin re-editar manualmente la línea de tiempo completa.</span>
+                      </p>
+                      <div class="testimonial-metrics">
+                        <span class="metric-badge purple" data-i18n="viostudioProject.impact.cards.system.metric1">Remotion + FFmpeg</span>
+                        <span class="metric-badge orange" data-i18n="viostudioProject.impact.cards.system.metric2">Cero keyframes manuales</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Project navigation -->
+                <div class="proj-navigation">
+                  <a href="vioagents.html" class="proj-nav-link">
+                    <i class="fas fa-arrow-left"></i>
+                    <div><span class="proj-nav-label" data-i18n="viostudioProject.navigation.previousProduct">Producto anterior</span><span data-i18n="viostudioProject.navigation.previousProductName">VioAgents</span></div>
+                  </a>
+                  <a href="capri-ai.html" class="proj-nav-link next">
+                    <i class="fas fa-arrow-right"></i>
+                    <div><span class="proj-nav-label" data-i18n="viostudioProject.navigation.nextProduct">Siguiente producto</span><span data-i18n="viostudioProject.navigation.nextProductName">Capri AI</span></div>
+                  </a>
+                </div>
+
+              </div>
+
+              <aside class="proj-sidebar">
+
+                <div class="sidebar-widget">
+                  <div class="sidebar-widget-title" data-i18n="viostudioProject.sidebar.techStack">Tech Stack</div>
+                  <div class="stack-list">
+                    <div class="stack-row"><span class="label" data-i18n="viostudioProject.sidebar.stack.engine">Motor</span><span class="value">React · Remotion</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="viostudioProject.sidebar.stack.language">Lenguaje</span><span class="value">TypeScript · Python</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="viostudioProject.sidebar.stack.audio">Voz TTS</span><span class="value">ElevenLabs · Kokoro.js</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="viostudioProject.sidebar.stack.encoding">Postproceso</span><span class="value">FFmpeg</span></div>
+                    <div class="stack-row"><span class="label" data-i18n="viostudioProject.sidebar.stack.ai">Guiones</span><span class="value">OpenAI / Gemini</span></div>
+                  </div>
+                </div>
+
+                <div class="sidebar-widget">
+                  <div class="sidebar-widget-title" data-i18n="viostudioProject.sidebar.keyFacts">Datos clave</div>
+                  <div class="metric-list">
+                    <div class="metric-row">
+                      <div class="metric-label" data-i18n="viostudioProject.sidebar.facts.resolution">Resolución</div>
+                      <div class="metric-value">1080×1920 @ 60fps</div>
+                    </div>
+                    <div class="metric-row">
+                      <div class="metric-label" data-i18n="viostudioProject.sidebar.facts.languages">Idiomas</div>
+                      <div class="metric-value" data-i18n="viostudioProject.sidebar.facts.languagesValue">ES + EN nativo</div>
+                    </div>
+                    <div class="metric-row">
+                      <div class="metric-label" data-i18n="viostudioProject.sidebar.facts.workflow">Enfoque</div>
+                      <div class="metric-value" data-i18n="viostudioProject.sidebar.facts.workflowValue">Video-as-Code</div>
+                    </div>
+                  </div>
+                </div>
+
+              </aside>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div class="container">
+            <p>Angel Espinoza &nbsp;·&nbsp; <a href="../index.html" data-i18n="viostudioProject.footer.portfolio">Portafolio</a></p>
+          </div>
+        </footer>
+
+      </main>
+    </div>
+
+    <div class="carousel-modal" id="carousel-modal">
+      <button type="button" class="carousel-modal-close" id="modal-close" aria-label="Close modal"><i class="fas fa-times"></i></button>
+      <button type="button" class="carousel-modal-nav carousel-modal-prev" id="modal-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+      <button type="button" class="carousel-modal-nav carousel-modal-next" id="modal-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+      <div class="carousel-modal-counter"><span id="modal-cur">1</span> / <span id="modal-tot">2</span></div>
+      <img loading="lazy" id="modal-img" src="" alt="" />
+    </div>
+
+    <script src="../vendor/jquery/jquery.min.js"></script>
+    <script src="../assets/js/template-loader.js"></script>
+    <script>
+      $(document).ready(function () {
+        $.easing.easeInOutCubic = function (x, t, b, c, d) {
+          if ((t /= d / 2) < 1) return (c / 2) * t * t * t + b;
+          return (c / 2) * ((t -= 2) * t * t + 2) + b;
+        };
+      });
+      document.addEventListener('DOMContentLoaded', async function () {
+        try { TemplateLoader.updateCSSPaths(); await TemplateLoader.loadSidebar(); } catch (e) { console.error(e); }
+      });
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/i18next/22.4.9/i18next.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/i18next-http-backend/2.1.1/i18nextHttpBackend.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-i18next/1.2.1/jquery-i18next.min.js"></script>
+    <script src="../assets/js/i18n-config.js"></script>
+    <script src="../assets/js/language-switcher.js"></script>
+    <script src="../assets/js/project-detail.js"></script>
+  </body>
+</html>

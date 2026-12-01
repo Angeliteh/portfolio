@@ -450,7 +450,7 @@
       "previousProduct": "Previous product",
       "previousProductName": "CSV Analyst",
       "nextProduct": "Next product",
-      "nextProductName": "MassMSG"
+      "nextProductName": "VioStudio (AdsRemotion)"
     },
     "sections": {
       "screenshots": "Product screenshots",
@@ -608,13 +608,13 @@
     "navigation": {
       "backToPortfolio": "Back to portfolio",
       "previousProduct": "Previous product",
-      "previousProductName": "VioAgents",
-      "nextProject": "Next",
-      "nextProjectName": "Excel Scraper"
+      "previousProductName": "Veloa (Nexo)",
+      "nextProject": "Next product",
+      "nextProjectName": "Forensic Data Extractor Suite"
     },
     "sections": {
       "screenshots": "Product Screenshots",
-      "demo": "Product Demo"
+      "demo": "Technical Details"
     },
     "placeholders": {
       "screenshotsSoon": "Screenshots coming soon",
@@ -623,7 +623,8 @@
     },
     "tabs": {
       "video": "Demo Video",
-      "security": "Security Engine"
+      "security": "Security Engine",
+      "runtime": "Local CDP Runtime"
     },
     "securityGuide": {
       "title": "Why standard bots get banned",
@@ -744,6 +745,10 @@
     },
     "footer": {
       "portfolio": "Portfolio"
+    },
+    "runtimeGuide": {
+      "title": "Local architecture with zero third-party sending servers",
+      "desc": "Each license is cryptographically bound by RSA signature and HWID to the user's machine. The Python worker runs a 5-second heartbeat loop to guarantee graceful shutdown if the desktop app closes mid-campaign."
     }
   },
   "forensicSuiteProject": {
@@ -3296,6 +3301,363 @@
       "realClientsValue": "Paid",
       "production": "Production",
       "productionValue": "All Deployed"
+    }
+  },
+  "viostudioProject": {
+    "badges": {
+      "engine": "Programmatic Video",
+      "remotion": "React + Remotion",
+      "live": "Live Pipeline"
+    },
+    "subtitle": "Programmatic video studio built with React, Remotion, and FFmpeg that renders 1080×1920 60fps vertical commercials with LLM scripts, synced neural TTS voiceovers, and kinetic captions with zero manual keyframing.",
+    "actions": {
+      "allProducts": "← All products"
+    },
+    "meta": {
+      "typeLabel": "Type",
+      "typeValue": "AI Video Engine",
+      "statusLabel": "Status",
+      "statusValue": "✦ Live",
+      "outputLabel": "Output",
+      "outputValue": "1080×1920 · 60 fps",
+      "builtByLabel": "Built by",
+      "builtByValue": "Solo, end to end"
+    },
+    "sections": {
+      "screenshots": "Product Screenshots",
+      "demo": "Product Demo"
+    },
+    "tabs": {
+      "video": "Sample Clip",
+      "pipeline": "Audio & Render"
+    },
+    "audioGuide": {
+      "title": "Automated script-to-MP4 pipeline",
+      "desc": "Each commercial combines parameterized React TypeScript scenes, ElevenLabs or local Kokoro.js TTS audio, word-level subtitle alignment, SFX transitions, and automatic music ducking before encoding to MP4."
+    },
+    "problem": {
+      "title": "The Problem",
+      "heading": "Timeline video editing doesn't scale for daily multi-product SaaS marketing.",
+      "p1": "Producing daily Reels, TikToks, and Shorts in English and Spanish across multiple SaaS products demands iterating hooks, captions, voiceovers, and UI mockups without spending hours dragging keyframes.",
+      "p2": "We needed to treat video as declarative software: versioned code, reusable React components, and reproducible batch renders driven by TypeScript and Python."
+    },
+    "architecture": {
+      "title": "Engine Architecture",
+      "heading": "Declarative scene composition + synced neural audio."
+    },
+    "pipeline": {
+      "title": "Production Pipeline",
+      "steps": {
+        "script": {
+          "title": "Script",
+          "desc": "Structures hook, pain point, and CTA in JSON props."
+        },
+        "voice": {
+          "title": "TTS Voice",
+          "desc": "Generates voiceover and word timestamps in ES/EN."
+        },
+        "render": {
+          "title": "React Scenes",
+          "desc": "Composes spring physics and 2.5D UI at 60 fps."
+        },
+        "export": {
+          "title": "MP4 Export",
+          "desc": "Delivers ready-to-publish Reels, Shorts, and web clips."
+        }
+      }
+    },
+    "challenges": {
+      "title": "Technical Challenges & Solutions",
+      "problemLabel": "Problem",
+      "solutionLabel": "Solution",
+      "items": {
+        "sync": {
+          "title": "Audio-visual drift across languages",
+          "problem": "Hardcoding scene frame counts causes clipped speech or awkward silence when switching between English and Spanish voiceovers.",
+          "solution": "Dynamic scene durations computed directly from TTS audio metadata and word-level timing markers."
+        },
+        "scale": {
+          "title": "Multi-brand variants without duplicated code",
+          "problem": "Each product needs its own palette, typography, metrics, and UI captures across dozens of weekly creatives.",
+          "solution": "Props-driven template architecture paired with a Showroom preview UI for fast creative iteration."
+        }
+      }
+    },
+    "impact": {
+      "title": "Operational Impact",
+      "cards": {
+        "speed": {
+          "name": "Programmatic Creatives",
+          "role": "Production output",
+          "quote": "Generates bilingual English and Spanish ads for CSV Analyst, VioAgents, and Veloa directly from reusable React code.",
+          "metric1": "Bilingual ES/EN",
+          "metric2": "Steady 60 fps"
+        },
+        "system": {
+          "name": "Multi-Product Engine",
+          "role": "Modular architecture",
+          "quote": "Lets marketing iterate visual hooks, isometric diagrams, and captions without rebuilding timelines by hand.",
+          "metric1": "Remotion + FFmpeg",
+          "metric2": "Zero manual keyframes"
+        }
+      }
+    },
+    "navigation": {
+      "backToPortfolio": "Back to portfolio",
+      "previousProduct": "Previous product",
+      "previousProductName": "VioAgents",
+      "nextProduct": "Next product",
+      "nextProductName": "Capri AI"
+    },
+    "sidebar": {
+      "techStack": "Tech Stack",
+      "stack": {
+        "engine": "Engine",
+        "language": "Language",
+        "audio": "TTS Audio",
+        "encoding": "Encoding",
+        "ai": "Scripts"
+      },
+      "keyFacts": "Key Facts",
+      "facts": {
+        "resolution": "Resolution",
+        "languages": "Languages",
+        "languagesValue": "Native ES + EN",
+        "workflow": "Approach",
+        "workflowValue": "Video-as-Code"
+      }
+    },
+    "footer": {
+      "portfolio": "Portfolio"
+    }
+  },
+  "capriProject": {
+    "badges": {
+      "desktop": "Desktop AI Agent",
+      "voice": "Voice & Vision",
+      "tools": "Tool Calling & OS"
+    },
+    "subtitle": "Local Windows desktop AI assistant featuring real-time voice wake/VAD, Whisper STT, persistent SQLite memory, and autonomous tool execution across OS windows and Chrome workflows.",
+    "actions": {
+      "allProducts": "← All products"
+    },
+    "meta": {
+      "typeLabel": "Type",
+      "typeValue": "Desktop AI Agent",
+      "statusLabel": "Status",
+      "statusValue": "✦ Local Desktop",
+      "voiceLabel": "Audio",
+      "voiceValue": "Whisper · VAD · TTS",
+      "builtByLabel": "Built by",
+      "builtByValue": "Solo, end to end"
+    },
+    "sections": {
+      "screenshots": "Product Screenshots",
+      "capabilities": "Capabilities & Modules"
+    },
+    "tabs": {
+      "voice": "Voice Pipeline",
+      "tools": "OS & Web Tools"
+    },
+    "voiceGuide": {
+      "title": "Bidirectional audio with Voice Activity Detection",
+      "desc": "Listens passively with lightweight local VAD, transcribes commands via Whisper, decides whether to answer directly or dispatch OS/browser tools, and plays low-latency local neural TTS replies."
+    },
+    "toolsGuide": {
+      "title": "Real control across windows, browser, and user state",
+      "desc": "Exposes typed tools to open applications, manage windows and browser tabs, read screen context, capture notes, schedule reminders, and query persistent SQLite history."
+    },
+    "problem": {
+      "title": "The Problem",
+      "heading": "Browser AI chats cannot see your screen or operate your desktop.",
+      "p1": "Alt-tabbing to paste context into a web chat breaks focus, while built-in OS voice assistants rely on rigid phrase triggers with zero reasoning or persistent workspace memory.",
+      "p2": "Capri AI was built as an always-ready desktop companion that listens, remembers, and takes direct action inside Windows."
+    },
+    "architecture": {
+      "title": "Hybrid Architecture",
+      "heading": "Lightweight Electron widget + FastAPI tool orchestrator."
+    },
+    "pipeline": {
+      "title": "Execution Cycle",
+      "steps": {
+        "listen": {
+          "title": "VAD Trigger",
+          "desc": "Lightweight always-on listening for human speech."
+        },
+        "stt": {
+          "title": "Whisper STT",
+          "desc": "Clean bilingual speech-to-text transcription."
+        },
+        "reason": {
+          "title": "Tool Calling",
+          "desc": "Dispatches SQLite memory, OS window, or Playwright actions."
+        },
+        "speak": {
+          "title": "TTS Reply",
+          "desc": "Streams crisp spoken desktop feedback immediately."
+        }
+      }
+    },
+    "challenges": {
+      "title": "Technical Challenges & Solutions",
+      "problemLabel": "Problem",
+      "solutionLabel": "Solution",
+      "items": {
+        "latency": {
+          "title": "End-to-end voice latency",
+          "problem": "Chaining full mic capture, heavy transcription, remote LLMs, and cloud TTS slows down desktop commands.",
+          "solution": "Hybrid routing combining early VAD segmentation, selectable local/cloud models, and fast local FastAPI tool execution."
+        },
+        "privacy": {
+          "title": "Cloud dependency for personal memory",
+          "problem": "Sending personal reminders, notes, and screen context to remote servers adds cost and privacy risk.",
+          "solution": "100% local SQLite persistence paired with configurable local or API model routing."
+        }
+      }
+    },
+    "navigation": {
+      "backToPortfolio": "Back to portfolio",
+      "previousProduct": "Previous product",
+      "previousProductName": "VioStudio (AdsRemotion)",
+      "nextProduct": "Next product",
+      "nextProductName": "Veloa (Nexo)"
+    },
+    "sidebar": {
+      "techStack": "Tech Stack",
+      "stack": {
+        "shell": "Shell UI",
+        "backend": "Backend",
+        "audio": "Voice",
+        "automation": "Browser",
+        "memory": "Memory"
+      },
+      "keyFacts": "Key Facts",
+      "facts": {
+        "mode": "Runtime",
+        "modeValue": "Local + Hybrid",
+        "memory": "Persistent State",
+        "memoryValue": "Local SQLite",
+        "platform": "Target OS"
+      }
+    },
+    "footer": {
+      "portfolio": "Portfolio"
+    }
+  },
+  "veloaProject": {
+    "badges": {
+      "saas": "Self-Service SaaS",
+      "rsvp": "Invitations & RSVP",
+      "live": "Live in Production"
+    },
+    "subtitle": "Production self-service SaaS (~13 active clients) for building interactive digital event invitations with live visual customization, per-guest QR passes, GPS maps, and WhatsApp RSVP.",
+    "actions": {
+      "visitSite": "Visit live site",
+      "allProducts": "← All products"
+    },
+    "meta": {
+      "typeLabel": "Type",
+      "typeValue": "Self-Service SaaS",
+      "statusLabel": "Status",
+      "statusValue": "✦ Live (~13 clients)",
+      "monetizationLabel": "Monetization",
+      "monetizationValue": "One-time · Stripe",
+      "builtByLabel": "Built by",
+      "builtByValue": "Solo, end to end"
+    },
+    "sections": {
+      "screenshots": "Product Screenshots",
+      "liveProduct": "Live Platform"
+    },
+    "tabs": {
+      "live": "Live Site",
+      "features": "Guest Experience"
+    },
+    "liveCard": {
+      "description": "Veloa (Nexo) runs in production with editorial templates for weddings, quinceañeras, and corporate events, letting hosts customize live drafts for free before one-time Stripe unlock.",
+      "openDemo": "Open invitaciones-digitales-r.vercel.app"
+    },
+    "guestGuide": {
+      "title": "From customization to event door check-in",
+      "desc": "Each published invitation gets a dedicated URL, animated galleries, Google Maps directions, gift registries, per-family QR access passes, and real-time RSVP sync via WhatsApp."
+    },
+    "problem": {
+      "title": "The Problem",
+      "heading": "Event invitations still rely on slow agencies or static PDFs.",
+      "p1": "Event hosts either overpay agencies for every small layout tweak or send static image invites that lack real-time headcount tracking and check-in passes.",
+      "p2": "I built a self-service visual builder so any host can customize, preview, publish, and track guest attendance in minutes."
+    },
+    "architecture": {
+      "title": "SaaS Architecture",
+      "heading": "Interactive React editor + serverless Python backend on Vercel."
+    },
+    "pipeline": {
+      "title": "User Flow",
+      "steps": {
+        "design": {
+          "title": "Template",
+          "desc": "Pick an editorial theme and event styling."
+        },
+        "customize": {
+          "title": "Live Editor",
+          "desc": "Add photos, GPS venue map, and live draft."
+        },
+        "publish": {
+          "title": "Stripe Unlock",
+          "desc": "One-time checkout unlocks domain & QR passes."
+        },
+        "rsvp": {
+          "title": "RSVP & QR",
+          "desc": "WhatsApp RSVP confirmation & check-in dashboard."
+        }
+      }
+    },
+    "challenges": {
+      "title": "Technical Challenges & Solutions",
+      "problemLabel": "Problem",
+      "solutionLabel": "Solution",
+      "items": {
+        "media": {
+          "title": "Heavy photo galleries on mobile networks",
+          "problem": "Hosts upload uncompressed high-resolution photos that slow down mobile loading for guests.",
+          "solution": "Direct Cloudinary upload pipeline with automatic responsive format optimization and CDN delivery."
+        },
+        "guests": {
+          "title": "Inaccurate RSVP counts & pass sharing",
+          "problem": "Tracking exact seat quotas per family across hundreds of guests becomes error-prone over manual chat messages.",
+          "solution": "Relational Neon PostgreSQL tracking with family seat limits, WhatsApp confirmation hooks, and per-guest QR badges."
+        }
+      }
+    },
+    "navigation": {
+      "backToPortfolio": "Back to portfolio",
+      "previousProduct": "Previous product",
+      "previousProductName": "Capri AI",
+      "nextProduct": "Next product",
+      "nextProductName": "MassMSG"
+    },
+    "sidebar": {
+      "tryIt": "Explore platform",
+      "techStack": "Tech Stack",
+      "stack": {
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "database": "Database",
+        "payments": "Payments",
+        "media": "Media CDN"
+      },
+      "keyFacts": "Key Facts",
+      "facts": {
+        "clients": "Production Traction",
+        "clientsValue": "~13 active clients",
+        "rsvp": "Confirmation",
+        "rsvpValue": "WhatsApp + QR Pass",
+        "billing": "Pricing",
+        "billingValue": "One-time Stripe"
+      }
+    },
+    "footer": {
+      "portfolio": "Portfolio"
     }
   }
 }

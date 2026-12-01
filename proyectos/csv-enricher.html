@@ -7,7 +7,6 @@
       name="description"
       content="CSV Analyst — AI-powered B2B SaaS platform for bulk CSV &amp; XLSX enrichment. Built with FastAPI, React, Stripe and OpenAI. Case study by Angel Espinoza."
     />
-    <meta name="description" content="CSV Analyst · Angel Espinoza - Caso de estudio de ingeniería de software por Angel Espinoza.">
     <title>CSV Analyst · Angel Espinoza</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -91,28 +90,23 @@
               <!-- ─ MAIN COLUMN ─ -->
               <div class="proj-main">
 
-                <!-- Screenshot carousel (add images to assets/images/projects/csv-enricher/) -->
+                <!-- Screenshot carousel -->
                 <div class="content-block">
                   <div class="content-block-title" data-i18n="csvEnricherProject.sections.screenshots">Capturas del producto</div>
 
                   <div class="proj-carousel-wrap" id="proj-carousel">
                     <div class="carousel-container">
-                      <button class="carousel-fullscreen-btn" id="fs-btn" title="Fullscreen"><i class="fas fa-expand"></i></button>
+                      <button type="button" class="carousel-fullscreen-btn" id="fs-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
                       <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">1</span></div>
 
                       <div class="carousel-slides count-1" id="carousel-slides">
                         <div class="carousel-slide">
-                          <!-- Placeholder: drop real screenshots to assets/images/projects/csv-enricher/ -->
-                          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:var(--text-subtle);font-family:var(--mono);font-size:13px;padding:48px;text-align:center;">
-                            <i class="fas fa-image" style="font-size:32px;opacity:0.3;"></i>
-                            <span data-i18n="csvEnricherProject.placeholders.screenshotsSoon">Capturas próximamente</span>
-                            <span style="font-size:11px;" data-i18n="csvEnricherProject.placeholders.screenshotsPath">Coloca imágenes en assets/images/projects/csv-enricher/</span>
-                          </div>
+                          <img src="../assets/images/products/csv-analyst.png" alt="Interfaz principal de CSV Analyst para enriquecimiento por lotes con IA" width="1440" height="900" loading="lazy" />
                         </div>
                       </div>
 
-                      <button class="carousel-btn prev" id="car-prev"><i class="fas fa-chevron-left"></i></button>
-                      <button class="carousel-btn next" id="car-next"><i class="fas fa-chevron-right"></i></button>
+                      <button type="button" class="carousel-btn prev" id="car-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+                      <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
                     </div>
                     <div class="carousel-indicators-row" id="car-dots"></div>
                   </div>
@@ -124,22 +118,39 @@
 
                   <div class="demo-tabs-wrap">
                     <div class="demo-tabs-header">
-                      <button class="demo-tab-btn active" data-tab="live">
+                      <button type="button" class="demo-tab-btn active" data-tab="live">
                         <i class="fas fa-globe"></i> <span data-i18n="csvEnricherProject.tabs.live">Producto en vivo</span>
                       </button>
-                      <button class="demo-tab-btn" data-tab="guide">
+                      <button type="button" class="demo-tab-btn" data-tab="guide">
                         <i class="fas fa-book-open"></i> <span data-i18n="csvEnricherProject.tabs.guide">Guía técnica</span>
                       </button>
                     </div>
 
-                    <div class="demo-tab-pane active" id="tab-live" style="display:flex;flex-direction:column;gap:14px;">
-                      <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:12px;">
-                        <div style="font-size:13px;color:var(--text-muted);" data-i18n="csvEnricherProject.liveCard.description">
-                          CSV Analyst está activo y en producción en csvanalyst.com. Puedes probar 10 filas gratis directo en la portada (sin registro) o crear cuenta gratuita con 500 filas gratis y paquetes desde $9 USD sin suscripción.
+                    <div class="demo-tab-pane active" id="tab-live">
+                      <div style="display:flex;flex-direction:column;gap:14px;">
+                        <div class="demo-video-frame">
+                          <video
+                            controls
+                            muted
+                            loop
+                            playsinline
+                            preload="none"
+                            loading="lazy"
+                            width="960"
+                            height="540"
+                            poster="../assets/images/products/csv-analyst.png"
+                          >
+                            <source src="../assets/media/csv-analyst-hover.mp4" type="video/mp4" />
+                          </video>
                         </div>
-                        <a href="https://csvanalyst.com/" target="_blank" class="btn-primary" style="width:fit-content;">
-                          <i class="fas fa-external-link-alt"></i> <span data-i18n="csvEnricherProject.liveCard.openDemo">Abrir csvanalyst.com</span>
-                        </a>
+                        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:12px;">
+                          <div style="font-size:13px;color:var(--text-muted);" data-i18n="csvEnricherProject.liveCard.description">
+                            CSV Analyst está activo y en producción en csvanalyst.com. Puedes probar 10 filas gratis directo en la portada (sin registro) o crear cuenta gratuita con 500 filas gratis y paquetes desde $9 USD sin suscripción.
+                          </div>
+                          <a href="https://csvanalyst.com/" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:fit-content;">
+                            <i class="fas fa-external-link-alt"></i> <span data-i18n="csvEnricherProject.liveCard.openDemo">Abrir csvanalyst.com</span>
+                          </a>
+                        </div>
                       </div>
                     </div>
 
@@ -557,20 +568,6 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-i18next/1.2.1/jquery-i18next.min.js"></script>
     <script src="../assets/js/i18n-config.js"></script>
     <script src="../assets/js/language-switcher.js"></script>
-
-    <!-- Tabs logic -->
-    <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      document.querySelectorAll('.demo-tab-btn').forEach(btn => {
-        btn.addEventListener('click', function () {
-          document.querySelectorAll('.demo-tab-btn').forEach(b => b.classList.remove('active'));
-          document.querySelectorAll('.demo-tab-pane').forEach(p => p.classList.remove('active'));
-          this.classList.add('active');
-          const pane = document.getElementById('tab-' + this.dataset.tab);
-          if (pane) pane.classList.add('active');
-        });
-      });
-    });
-    </script>
+    <script src="../assets/js/project-detail.js"></script>
   </body>
 </html>

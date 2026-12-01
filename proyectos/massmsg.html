@@ -7,7 +7,6 @@
       name="description"
       content="MassMSG — Desktop RPA platform for intelligent messaging automation. Stealth browser control, RSA licensing, and human emulation engine. Case study by Angel Espinoza."
     />
-    <meta name="description" content="MassMSG · Angel Espinoza - Caso de estudio de ingeniería de software por Angel Espinoza.">
     <title>MassMSG · Angel Espinoza</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -77,59 +76,59 @@
 
               <div class="proj-main">
 
-                <!-- Screenshot carousel (add images to assets/images/projects/massmsg/) -->
+                <!-- Screenshot carousel -->
                 <div class="content-block">
                   <div class="content-block-title" data-i18n="massmsgProject.sections.screenshots">Capturas del producto</div>
 
                   <div class="proj-carousel-wrap" id="proj-carousel">
                     <div class="carousel-container">
-                      <button class="carousel-fullscreen-btn" id="fs-btn" title="Fullscreen"><i class="fas fa-expand"></i></button>
-                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">1</span></div>
+                      <button type="button" class="carousel-fullscreen-btn" id="fs-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
+                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">2</span></div>
 
-                      <div class="carousel-slides count-1" id="carousel-slides">
+                      <div class="carousel-slides count-2" id="carousel-slides">
                         <div class="carousel-slide">
-                          <!-- Placeholder -->
-                          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:var(--text-subtle);font-family:var(--mono);font-size:13px;padding:48px;text-align:center;">
-                            <i class="fas fa-image" style="font-size:32px;opacity:0.3;"></i>
-                            <span data-i18n="massmsgProject.placeholders.screenshotsSoon">Capturas próximamente</span>
-                            <span style="font-size:11px;" data-i18n="massmsgProject.placeholders.screenshotsPath">Coloca imágenes en assets/images/projects/massmsg/</span>
-                          </div>
+                          <img src="../assets/images/products/massmsg.png" alt="Dashboard de envíos y métricas de MassMSG (RelayFlow)" width="1162" height="748" loading="lazy" />
+                        </div>
+                        <div class="carousel-slide">
+                          <img src="../assets/images/products/massmsg-stealth.png" alt="Configuración de motor stealth humano y delays variables en MassMSG" loading="lazy" />
                         </div>
                       </div>
 
-                      <button class="carousel-btn prev" id="car-prev"><i class="fas fa-chevron-left"></i></button>
-                      <button class="carousel-btn next" id="car-next"><i class="fas fa-chevron-right"></i></button>
+                      <button type="button" class="carousel-btn prev" id="car-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+                      <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
                     </div>
                     <div class="carousel-indicators-row" id="car-dots"></div>
                   </div>
                 </div>
 
-                <!-- Video demo tabs -->
+                <!-- Security & runtime architecture tabs -->
                 <div class="content-block">
-                  <div class="content-block-title" data-i18n="massmsgProject.sections.demo">Demo del producto</div>
+                  <div class="content-block-title" data-i18n="massmsgProject.sections.demo">Detalles técnicos</div>
 
                   <div class="demo-tabs-wrap">
                     <div class="demo-tabs-header">
-                      <button class="demo-tab-btn active" data-tab="video">
-                        <i class="fas fa-play-circle"></i> <span data-i18n="massmsgProject.tabs.video">Video demo</span>
-                      </button>
-                      <button class="demo-tab-btn" data-tab="guide">
+                      <button type="button" class="demo-tab-btn active" data-tab="guide">
                         <i class="fas fa-shield-alt"></i> <span data-i18n="massmsgProject.tabs.security">Motor de seguridad</span>
                       </button>
+                      <button type="button" class="demo-tab-btn" data-tab="runtime">
+                        <i class="fas fa-desktop"></i> <span data-i18n="massmsgProject.tabs.runtime">Ejecución local CDP</span>
+                      </button>
                     </div>
 
-                    <div class="demo-tab-pane active" id="tab-video">
-                      <div style="width:100%;aspect-ratio:16/9;background:var(--bg-card);border:1px dashed var(--border-mid);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:var(--text-subtle);">
-                        <i class="fab fa-youtube" style="font-size:32px;opacity:0.5;"></i>
-                        <span style="font-size:13px;" data-i18n="massmsgProject.placeholders.videoSoon">Video demo en YouTube próximamente</span>
-                      </div>
-                    </div>
-
-                    <div class="demo-tab-pane" id="tab-guide">
-                      <div style="display:flex;flex-direction:column;gap:16px;">
+                    <div class="demo-tab-pane active" id="tab-guide">
+                      <div style="display:flex;flex-direction:column;gap:12px;">
                         <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="massmsgProject.securityGuide.title">Por qué banean a los bots estándar</h3>
                         <p style="font-size:13px;color:var(--text-muted);line-height:1.6;margin:0;" data-i18n="massmsgProject.securityGuide.desc">
                           Las herramientas cloud de automatización inyectan requests o usan navegadores headless desde IPs de datacenter. Las plataformas lo detectan de inmediato. MassMSG controla tu Chrome local real, escribe letra por letra con delay variable y hasta corrige errores como una persona.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="demo-tab-pane" id="tab-runtime">
+                      <div style="display:flex;flex-direction:column;gap:12px;">
+                        <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="massmsgProject.runtimeGuide.title">Arquitectura local sin servidores de envío</h3>
+                        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;margin:0;" data-i18n="massmsgProject.runtimeGuide.desc">
+                          Cada licencia queda vinculada por firma RSA + identificador HWID al equipo del usuario. El proceso Python mantiene un heartbeat cada 5 segundos para garantizar cierre limpio si el usuario cierra la app en medio de una campaña.
                         </p>
                       </div>
                     </div>
@@ -356,13 +355,13 @@
 
                 <!-- Project navigation -->
                 <div class="proj-navigation">
-                  <a href="vioagents.html" class="proj-nav-link">
+                  <a href="veloa.html" class="proj-nav-link">
                     <i class="fas fa-arrow-left"></i>
-                    <div><span class="proj-nav-label" data-i18n="massmsgProject.navigation.previousProduct">Producto anterior</span><span data-i18n="massmsgProject.navigation.previousProductName">VioAgents</span></div>
+                    <div><span class="proj-nav-label" data-i18n="massmsgProject.navigation.previousProduct">Producto anterior</span><span data-i18n="massmsgProject.navigation.previousProductName">Veloa (Nexo)</span></div>
                   </a>
-                  <a href="excel-scraper.html" class="proj-nav-link next">
+                  <a href="forensic-suite.html" class="proj-nav-link next">
                     <i class="fas fa-arrow-right"></i>
-                    <div><span class="proj-nav-label" data-i18n="massmsgProject.navigation.nextProject">Siguiente</span><span data-i18n="massmsgProject.navigation.nextProjectName">Excel Scraper</span></div>
+                    <div><span class="proj-nav-label" data-i18n="massmsgProject.navigation.nextProject">Siguiente</span><span data-i18n="massmsgProject.navigation.nextProjectName">Forensic Data Extractor Suite</span></div>
                   </a>
                 </div>
 
@@ -445,20 +444,6 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-i18next/1.2.1/jquery-i18next.min.js"></script>
     <script src="../assets/js/i18n-config.js"></script>
     <script src="../assets/js/language-switcher.js"></script>
-
-    <!-- Tabs logic -->
-    <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      document.querySelectorAll('.demo-tab-btn').forEach(btn => {
-        btn.addEventListener('click', function () {
-          document.querySelectorAll('.demo-tab-btn').forEach(b => b.classList.remove('active'));
-          document.querySelectorAll('.demo-tab-pane').forEach(p => p.classList.remove('active'));
-          this.classList.add('active');
-          const pane = document.getElementById('tab-' + this.dataset.tab);
-          if (pane) pane.classList.add('active');
-        });
-      });
-    });
-    </script>
+    <script src="../assets/js/project-detail.js"></script>
   </body>
 </html>
