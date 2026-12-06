@@ -596,7 +596,9 @@
       "s2Title": "Caso Clínicas & Citas",
       "s2Desc": "Calificación de paciente y reserva automática en Google Calendar.",
       "s3Title": "Notas de Voz + Catálogo",
-      "s3Desc": "Transcripción Whisper, consulta de precios reales y cierre sin alucinar."
+      "s3Desc": "Transcripción Whisper, consulta de precios reales y cierre sin alucinar.",
+      "s4Title": "Pizarra Técnica · Ferretería 6/6",
+      "s4Desc": "Desglose de 6 piezas: comprensión natural, inventario CSV real, visión de fotos, PDF, pase a humano y CRM."
     }
   },
   "massmsgProject": {
@@ -3229,7 +3231,13 @@
       "s3Title": "Before / After Ad",
       "s3Desc": "Contraste visual entre plantilla estática y pieza animada 60fps.",
       "s4Title": "Animated Showreel (9:16)",
-      "s4Desc": "Transiciones continuas para Reels, TikTok y YouTube Shorts."
+      "s4Desc": "Transiciones continuas para Reels, TikTok y YouTube Shorts.",
+      "s5Title": "Cafetería Local · 2D Editorial",
+      "s5Desc": "Ilustración 2D cálida con cámara editorial para negocios locales.",
+      "s6Title": "Fintech Glass 3D · Data Motion",
+      "s6Desc": "Tarjeta 3D metálica, gráfica animada y métricas B2B en tiempo real.",
+      "s7Title": "Tipografía Cinética · Swiss Bold",
+      "s7Desc": "Revista tipográfica de alto contraste con cortes rítmicos y diseño sonoro."
     }
   },
   "capriProject": {
@@ -3257,6 +3265,7 @@
       "capabilities": "Capacidades y módulos"
     },
     "tabs": {
+      "video": "Demo de arquitectura",
       "voice": "Flujo de voz",
       "tools": "Herramientas OS y web"
     },

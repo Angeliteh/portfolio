@@ -367,7 +367,7 @@
 
               <!-- ── CAPRI AI ── -->
               <div class="product-card">
-                <div class="product-media product-media--contain">
+                <div class="product-media product-media--contain" data-video-card>
                   <img
                     class="product-media-img"
                     src="assets/images/products/capri-ai.png"
@@ -377,6 +377,28 @@
                     loading="lazy"
                     decoding="async"
                   />
+                  <video
+                    class="product-media-video"
+                    width="640"
+                    height="360"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    loading="lazy"
+                    aria-hidden="true"
+                  >
+                    <source data-src="assets/media/capri-ai-hover.mp4" type="video/mp4" />
+                  </video>
+                  <button
+                    type="button"
+                    class="product-media-toggle"
+                    aria-pressed="false"
+                    aria-label="Reproducir demo en video de Capri AI"
+                  >
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span data-i18n="landing.products.previewBtn">Demo</span>
+                  </button>
                 </div>
 
                 <div class="product-header">
@@ -474,7 +496,7 @@
 
               <!-- ── MASSMSG ── -->
               <div class="product-card">
-                <div class="product-media">
+                <div class="product-media" data-video-card>
                   <img
                     class="product-media-img"
                     src="assets/images/products/massmsg.png"
@@ -484,6 +506,28 @@
                     loading="lazy"
                     decoding="async"
                   />
+                  <video
+                    class="product-media-video"
+                    width="640"
+                    height="360"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    loading="lazy"
+                    aria-hidden="true"
+                  >
+                    <source data-src="assets/media/massmsg-hover.mp4" type="video/mp4" />
+                  </video>
+                  <button
+                    type="button"
+                    class="product-media-toggle"
+                    aria-pressed="false"
+                    aria-label="Reproducir demo en video de MassMSG"
+                  >
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span data-i18n="landing.products.previewBtn">Demo</span>
+                  </button>
                 </div>
 
                 <div class="product-header">

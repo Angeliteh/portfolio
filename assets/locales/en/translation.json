@@ -596,7 +596,9 @@
       "s2Title": "Clinics & Booking Flow",
       "s2Desc": "Patient qualification and automated appointment scheduling via Google Calendar.",
       "s3Title": "Voice Notes + Real Catalog",
-      "s3Desc": "Whisper audio transcription, live price lookup, and zero-hallucination replies."
+      "s3Desc": "Whisper audio transcription, live price lookup, and zero-hallucination replies.",
+      "s4Title": "Technical Blueprint · 6-Module Architecture",
+      "s4Desc": "6-module flow: natural NLU parsing, live CSV inventory, photo vision, PDF quote, human handoff, and CRM."
     }
   },
   "massmsgProject": {
@@ -3455,7 +3457,13 @@
       "s3Title": "Before / After Ad",
       "s3Desc": "Visual contrast between a static template and a 60fps animated motion piece.",
       "s4Title": "Animated Showreel (9:16)",
-      "s4Desc": "Continuous camera transitions built for Reels, TikTok, and YouTube Shorts."
+      "s4Desc": "Continuous camera transitions built for Reels, TikTok, and YouTube Shorts.",
+      "s5Title": "Local Cafe · Warm 2D Editorial",
+      "s5Desc": "Warm 2D illustrated motion with editorial camera push-in for local businesses.",
+      "s6Title": "Fintech Glass 3D · Data Motion",
+      "s6Desc": "3D metallic card motion, live chart reveal, and SaaS B2B revenue notifications.",
+      "s7Title": "Kinetic Typography · Swiss Bold",
+      "s7Desc": "High-contrast Swiss magazine pacing with bold cuts and custom SFX."
     }
   },
   "capriProject": {
@@ -3483,6 +3491,7 @@
       "capabilities": "Capabilities & Modules"
     },
     "tabs": {
+      "video": "Architecture Demo",
       "voice": "Voice Pipeline",
       "tools": "OS & Web Tools"
     },

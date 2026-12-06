@@ -107,7 +107,10 @@
 
                   <div class="demo-tabs-wrap">
                     <div class="demo-tabs-header">
-                      <button type="button" class="demo-tab-btn active" data-tab="guide">
+                      <button type="button" class="demo-tab-btn active" data-tab="video">
+                        <i class="fas fa-play-circle"></i> <span data-i18n="massmsgProject.tabs.video">Video demo</span>
+                      </button>
+                      <button type="button" class="demo-tab-btn" data-tab="guide">
                         <i class="fas fa-shield-alt"></i> <span data-i18n="massmsgProject.tabs.security">Motor de seguridad</span>
                       </button>
                       <button type="button" class="demo-tab-btn" data-tab="runtime">
@@ -115,7 +118,22 @@
                       </button>
                     </div>
 
-                    <div class="demo-tab-pane active" id="tab-guide">
+                    <div class="demo-tab-pane active" id="tab-video">
+                      <div class="demo-video-frame">
+                        <video
+                          controls
+                          playsinline
+                          preload="metadata"
+                          width="1280"
+                          height="720"
+                          poster="../assets/media/massmsg-16x9.png"
+                        >
+                          <source src="../assets/media/massmsg-16x9.mp4" type="video/mp4" />
+                        </video>
+                      </div>
+                    </div>
+
+                    <div class="demo-tab-pane" id="tab-guide">
                       <div style="display:flex;flex-direction:column;gap:12px;">
                         <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="massmsgProject.securityGuide.title">Por qué banean a los bots estándar</h3>
                         <p style="font-size:13px;color:var(--text-muted);line-height:1.6;margin:0;" data-i18n="massmsgProject.securityGuide.desc">
