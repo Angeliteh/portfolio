@@ -116,13 +116,39 @@
                     </div>
 
                     <div class="demo-tab-pane active" id="tab-live">
-                      <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:12px;">
-                        <div style="font-size:13px;color:var(--text-muted);" data-i18n="veloaProject.liveCard.description">
-                          Veloa (Nexo) opera en producción con plantillas editoriales listas para bodas, XV años y eventos corporativos, permitiendo personalizar borradores gratis antes del pago único en Stripe.
+                      <div style="display:flex;flex-direction:column;gap:16px;">
+                        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:12px;">
+                          <div style="font-size:13px;color:var(--text-muted);" data-i18n="veloaProject.liveCard.description">
+                            Veloa (Nexo) opera en producción con plantillas editoriales listas para bodas, XV años y eventos corporativos, permitiendo personalizar borradores gratis antes del pago único en Stripe.
+                          </div>
+                          <a href="https://invitaciones-digitales-r.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:fit-content;">
+                            <i class="fas fa-external-link-alt"></i> <span data-i18n="veloaProject.liveCard.openDemo">Abrir invitaciones-digitales-r.vercel.app</span>
+                          </a>
                         </div>
-                        <a href="https://invitaciones-digitales-r.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:fit-content;">
-                          <i class="fas fa-external-link-alt"></i> <span data-i18n="veloaProject.liveCard.openDemo">Abrir invitaciones-digitales-r.vercel.app</span>
-                        </a>
+                        <div class="media-showroom-grid">
+                          <div class="media-sample-card">
+                            <div class="media-sample-frame ratio-4x5">
+                              <video controls playsinline preload="metadata">
+                                <source src="../assets/media/veloa-gallery-4x5.mp4" type="video/mp4" />
+                              </video>
+                            </div>
+                            <div class="media-sample-meta">
+                              <h4>Galería Completa (4:5)</h4>
+                              <p>Recorrido animado por estilos editoriales, mapas y pases QR.</p>
+                            </div>
+                          </div>
+                          <div class="media-sample-card">
+                            <div class="media-sample-frame">
+                              <video controls playsinline preload="metadata">
+                                <source src="../assets/media/veloa-vintage-12s.mp4" type="video/mp4" />
+                              </video>
+                            </div>
+                            <div class="media-sample-meta">
+                              <h4>Estilo Vintage (9:16)</h4>
+                              <p>Vista móvil rápida con música, cuenta regresiva y confirmación WhatsApp.</p>
+                            </div>
+                          </div>
+                        </div>
                       </div>
                     </div>
 
@@ -332,3 +358,4 @@
     <script src="../assets/js/project-detail.js"></script>
   </body>
 </html>
+
