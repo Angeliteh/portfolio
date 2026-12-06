@@ -76,25 +76,23 @@
 
               <div class="proj-main">
 
-                <!-- Screenshot carousel -->
+                <!-- Hero Motion Banner (Above the fold) -->
                 <div class="content-block">
-                  <div class="content-block-title" data-i18n="capriProject.sections.screenshots">Capturas del producto</div>
-
-                  <div class="proj-carousel-wrap" id="proj-carousel">
-                    <div class="carousel-container">
-                      <button type="button" class="carousel-fullscreen-btn" id="fs-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
-                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">1</span></div>
-
-                      <div class="carousel-slides count-1" id="carousel-slides">
-                        <div class="carousel-slide">
-                          <img src="../assets/images/products/capri-ai.png" alt="Widget de escritorio Capri AI con configuración de voz, modelos y memoria" width="380" height="700" loading="lazy" />
-                        </div>
-                      </div>
-
-                      <button type="button" class="carousel-btn prev" id="car-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
-                      <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
-                    </div>
-                    <div class="carousel-indicators-row" id="car-dots"></div>
+                  <div class="content-block-title" data-i18n="capriProject.tabs.video">Demo de arquitectura</div>
+                  <div class="demo-video-frame">
+                    <video
+                      autoplay
+                      muted
+                      loop
+                      controls
+                      playsinline
+                      preload="auto"
+                      width="1280"
+                      height="720"
+                      poster="../assets/media/capri-ai-16x9.png"
+                    >
+                      <source src="../assets/media/capri-ai-16x9.mp4" type="video/mp4" />
+                    </video>
                   </div>
                 </div>
 
@@ -104,10 +102,7 @@
 
                   <div class="demo-tabs-wrap">
                     <div class="demo-tabs-header">
-                      <button type="button" class="demo-tab-btn active" data-tab="video">
-                        <i class="fas fa-play-circle"></i> <span data-i18n="capriProject.tabs.video">Demo de arquitectura</span>
-                      </button>
-                      <button type="button" class="demo-tab-btn" data-tab="voice">
+                      <button type="button" class="demo-tab-btn active" data-tab="voice">
                         <i class="fas fa-microphone-alt"></i> <span data-i18n="capriProject.tabs.voice">Flujo de voz</span>
                       </button>
                       <button type="button" class="demo-tab-btn" data-tab="tools">
@@ -115,22 +110,7 @@
                       </button>
                     </div>
 
-                    <div class="demo-tab-pane active" id="tab-video">
-                      <div class="demo-video-frame">
-                        <video
-                          controls
-                          playsinline
-                          preload="metadata"
-                          width="1280"
-                          height="720"
-                          poster="../assets/media/capri-ai-16x9.png"
-                        >
-                          <source src="../assets/media/capri-ai-16x9.mp4" type="video/mp4" />
-                        </video>
-                      </div>
-                    </div>
-
-                    <div class="demo-tab-pane" id="tab-voice">
+                    <div class="demo-tab-pane active" id="tab-voice">
                       <div style="display:flex;flex-direction:column;gap:12px;">
                         <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="capriProject.voiceGuide.title">Audio bidireccional con detección de actividad vocal</h3>
                         <p style="font-size:13px;color:var(--text-muted);line-height:1.7;margin:0;" data-i18n="capriProject.voiceGuide.desc">
@@ -147,6 +127,31 @@
                         </p>
                       </div>
                     </div>
+                  </div>
+                </div>
+
+                <!-- Screenshot carousel -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="capriProject.sections.screenshots">Capturas del producto</div>
+
+                  <div class="proj-carousel-wrap" id="proj-carousel">
+                    <div class="carousel-container">
+                      <button type="button" class="carousel-fullscreen-btn" id="fs-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
+                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">2</span></div>
+
+                      <div class="carousel-slides count-2" id="carousel-slides">
+                        <div class="carousel-slide">
+                          <img src="../assets/media/capri-ai-16x9.png" alt="Capri AI: Screen Vision y panel Mainframe local" width="1280" height="720" loading="lazy" />
+                        </div>
+                        <div class="carousel-slide">
+                          <img src="../assets/images/products/capri-ai.png" alt="Widget de escritorio Capri AI con configuración de voz, modelos y memoria" width="380" height="700" loading="lazy" />
+                        </div>
+                      </div>
+
+                      <button type="button" class="carousel-btn prev" id="car-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+                      <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-indicators-row" id="car-dots"></div>
                   </div>
                 </div>
 

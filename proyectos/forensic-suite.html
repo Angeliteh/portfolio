@@ -76,70 +76,34 @@
 
               <div class="proj-main">
 
-                <!-- Screenshot carousel (add images to assets/images/projects/forensic-suite/) -->
+                <!-- Hero Motion Banner (Above the fold) -->
                 <div class="content-block">
-                  <div class="content-block-title" data-i18n="forensicSuiteProject.sections.screenshots">Capturas del producto</div>
-
-                  <div class="proj-carousel-wrap" id="proj-carousel">
-                    <div class="carousel-container">
-                      <button class="carousel-fullscreen-btn" id="fs-btn" title="Fullscreen"><i class="fas fa-expand"></i></button>
-                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">1</span></div>
-
-                      <div class="carousel-slides count-1" id="carousel-slides">
-                        <div class="carousel-slide">
-                          <!-- Placeholder -->
-                          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:var(--text-subtle);font-family:var(--mono);font-size:13px;padding:48px;text-align:center;">
-                            <i class="fas fa-image" style="font-size:32px;opacity:0.3;"></i>
-                            <span data-i18n="forensicSuiteProject.placeholders.screenshotsSoon">Capturas próximamente</span>
-                            <span style="font-size:11px;" data-i18n="forensicSuiteProject.placeholders.screenshotsPath">Coloca imágenes en assets/images/projects/forensic-suite/</span>
-                          </div>
-                        </div>
-                      </div>
-
-                      <button class="carousel-btn prev" id="car-prev"><i class="fas fa-chevron-left"></i></button>
-                      <button class="carousel-btn next" id="car-next"><i class="fas fa-chevron-right"></i></button>
-                    </div>
-                    <div class="carousel-indicators-row" id="car-dots"></div>
+                  <div class="content-block-title" data-i18n="forensicSuiteProject.sections.demo">Demo del producto</div>
+                  <div class="demo-video-frame">
+                    <video
+                      autoplay
+                      muted
+                      loop
+                      controls
+                      playsinline
+                      preload="auto"
+                      width="1280"
+                      height="720"
+                      poster="../assets/media/forensic-suite-16x9.png"
+                    >
+                      <source src="../assets/media/forensic-suite-16x9.mp4" type="video/mp4" />
+                    </video>
                   </div>
                 </div>
 
-                <!-- Video demo tabs -->
+                <!-- Certified PDF highlight -->
                 <div class="content-block">
-                  <div class="content-block-title" data-i18n="forensicSuiteProject.sections.demo">Demo del producto</div>
-
-                  <div class="demo-tabs-wrap">
-                    <div class="demo-tabs-header">
-                      <button class="demo-tab-btn active" data-tab="video">
-                        <i class="fas fa-play-circle"></i> <span data-i18n="forensicSuiteProject.tabs.video">Video demo</span>
-                      </button>
-                      <button class="demo-tab-btn" data-tab="guide">
-                        <i class="fas fa-file-pdf"></i> <span data-i18n="forensicSuiteProject.tabs.pdf">Certificado PDF</span>
-                      </button>
-                    </div>
-
-                    <div class="demo-tab-pane active" id="tab-video">
-                      <div class="demo-video-frame">
-                        <video
-                          controls
-                          playsinline
-                          preload="metadata"
-                          width="1280"
-                          height="720"
-                          poster="../assets/media/forensic-suite-16x9.png"
-                        >
-                          <source src="../assets/media/forensic-suite-16x9.mp4" type="video/mp4" />
-                        </video>
-                      </div>
-                    </div>
-
-                    <div class="demo-tab-pane" id="tab-guide">
-                      <div style="display:flex;flex-direction:column;gap:16px;">
-                        <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="forensicSuiteProject.pdfGuide.title">El resultado</h3>
-                        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;margin:0;" data-i18n="forensicSuiteProject.pdfGuide.desc">
-                          El sistema genera un PDF formal con inventario de todos los archivos extraídos y su hash SHA-256 calculado. Como ese hash se obtiene exactamente al escribir el buffer a disco, alterar la evidencia después cambia el hash y protege la cadena de custodia.
-                        </p>
-                      </div>
-                    </div>
+                  <div class="content-block-title" data-i18n="forensicSuiteProject.tabs.pdf">Certificado PDF</div>
+                  <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:10px;">
+                    <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="forensicSuiteProject.pdfGuide.title">El resultado</h3>
+                    <p style="font-size:13px;color:var(--text-muted);line-height:1.6;margin:0;" data-i18n="forensicSuiteProject.pdfGuide.desc">
+                      El sistema genera un PDF formal con inventario de todos los archivos extraídos y su hash SHA-256 calculado. Como ese hash se obtiene exactamente al escribir el buffer a disco, alterar la evidencia después cambia el hash y protege la cadena de custodia.
+                    </p>
                   </div>
                 </div>
 

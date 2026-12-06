@@ -76,6 +76,60 @@
 
               <div class="proj-main">
 
+                <!-- Hero Motion Banner (Above the fold) -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="massmsgProject.tabs.video">Video demo</div>
+                  <div class="demo-video-frame">
+                    <video
+                      autoplay
+                      muted
+                      loop
+                      controls
+                      playsinline
+                      preload="auto"
+                      width="1280"
+                      height="720"
+                      poster="../assets/media/massmsg-16x9.png"
+                    >
+                      <source src="../assets/media/massmsg-16x9.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                </div>
+
+                <!-- Security & runtime architecture tabs -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="massmsgProject.sections.demo">Detalles técnicos</div>
+
+                  <div class="demo-tabs-wrap">
+                    <div class="demo-tabs-header">
+                      <button type="button" class="demo-tab-btn active" data-tab="guide">
+                        <i class="fas fa-shield-alt"></i> <span data-i18n="massmsgProject.tabs.security">Motor de seguridad</span>
+                      </button>
+                      <button type="button" class="demo-tab-btn" data-tab="runtime">
+                        <i class="fas fa-desktop"></i> <span data-i18n="massmsgProject.tabs.runtime">Ejecución local CDP</span>
+                      </button>
+                    </div>
+
+                    <div class="demo-tab-pane active" id="tab-guide">
+                      <div style="display:flex;flex-direction:column;gap:12px;">
+                        <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="massmsgProject.securityGuide.title">Por qué banean a los bots estándar</h3>
+                        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;margin:0;" data-i18n="massmsgProject.securityGuide.desc">
+                          Las herramientas cloud de automatización inyectan requests o usan navegadores headless desde IPs de datacenter. Las plataformas lo detectan de inmediato. MassMSG controla tu Chrome local real, escribe letra por letra con delay variable y hasta corrige errores como una persona.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="demo-tab-pane" id="tab-runtime">
+                      <div style="display:flex;flex-direction:column;gap:12px;">
+                        <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="massmsgProject.runtimeGuide.title">Arquitectura local sin servidores de envío</h3>
+                        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;margin:0;" data-i18n="massmsgProject.runtimeGuide.desc">
+                          Cada licencia queda vinculada por firma RSA + identificador HWID al equipo del usuario. El proceso Python mantiene un heartbeat cada 5 segundos para garantizar cierre limpio si el usuario cierra la app en medio de una campaña.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
                 <!-- Screenshot carousel -->
                 <div class="content-block">
                   <div class="content-block-title" data-i18n="massmsgProject.sections.screenshots">Capturas del producto</div>
@@ -98,58 +152,6 @@
                       <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
                     </div>
                     <div class="carousel-indicators-row" id="car-dots"></div>
-                  </div>
-                </div>
-
-                <!-- Security & runtime architecture tabs -->
-                <div class="content-block">
-                  <div class="content-block-title" data-i18n="massmsgProject.sections.demo">Detalles técnicos</div>
-
-                  <div class="demo-tabs-wrap">
-                    <div class="demo-tabs-header">
-                      <button type="button" class="demo-tab-btn active" data-tab="video">
-                        <i class="fas fa-play-circle"></i> <span data-i18n="massmsgProject.tabs.video">Video demo</span>
-                      </button>
-                      <button type="button" class="demo-tab-btn" data-tab="guide">
-                        <i class="fas fa-shield-alt"></i> <span data-i18n="massmsgProject.tabs.security">Motor de seguridad</span>
-                      </button>
-                      <button type="button" class="demo-tab-btn" data-tab="runtime">
-                        <i class="fas fa-desktop"></i> <span data-i18n="massmsgProject.tabs.runtime">Ejecución local CDP</span>
-                      </button>
-                    </div>
-
-                    <div class="demo-tab-pane active" id="tab-video">
-                      <div class="demo-video-frame">
-                        <video
-                          controls
-                          playsinline
-                          preload="metadata"
-                          width="1280"
-                          height="720"
-                          poster="../assets/media/massmsg-16x9.png"
-                        >
-                          <source src="../assets/media/massmsg-16x9.mp4" type="video/mp4" />
-                        </video>
-                      </div>
-                    </div>
-
-                    <div class="demo-tab-pane" id="tab-guide">
-                      <div style="display:flex;flex-direction:column;gap:12px;">
-                        <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="massmsgProject.securityGuide.title">Por qué banean a los bots estándar</h3>
-                        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;margin:0;" data-i18n="massmsgProject.securityGuide.desc">
-                          Las herramientas cloud de automatización inyectan requests o usan navegadores headless desde IPs de datacenter. Las plataformas lo detectan de inmediato. MassMSG controla tu Chrome local real, escribe letra por letra con delay variable y hasta corrige errores como una persona.
-                        </p>
-                      </div>
-                    </div>
-
-                    <div class="demo-tab-pane" id="tab-runtime">
-                      <div style="display:flex;flex-direction:column;gap:12px;">
-                        <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="massmsgProject.runtimeGuide.title">Arquitectura local sin servidores de envío</h3>
-                        <p style="font-size:13px;color:var(--text-muted);line-height:1.6;margin:0;" data-i18n="massmsgProject.runtimeGuide.desc">
-                          Cada licencia queda vinculada por firma RSA + identificador HWID al equipo del usuario. El proceso Python mantiene un heartbeat cada 5 segundos para garantizar cierre limpio si el usuario cierra la app en medio de una campaña.
-                        </p>
-                      </div>
-                    </div>
                   </div>
                 </div>
 

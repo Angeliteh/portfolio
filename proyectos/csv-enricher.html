@@ -90,29 +90,7 @@
               <!-- ─ MAIN COLUMN ─ -->
               <div class="proj-main">
 
-                <!-- Screenshot carousel -->
-                <div class="content-block">
-                  <div class="content-block-title" data-i18n="csvEnricherProject.sections.screenshots">Capturas del producto</div>
-
-                  <div class="proj-carousel-wrap" id="proj-carousel">
-                    <div class="carousel-container">
-                      <button type="button" class="carousel-fullscreen-btn" id="fs-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
-                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">1</span></div>
-
-                      <div class="carousel-slides count-1" id="carousel-slides">
-                        <div class="carousel-slide">
-                          <img src="../assets/images/products/csv-analyst.png" alt="Interfaz principal de CSV Analyst para enriquecimiento por lotes con IA" width="1440" height="900" loading="lazy" />
-                        </div>
-                      </div>
-
-                      <button type="button" class="carousel-btn prev" id="car-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
-                      <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
-                    </div>
-                    <div class="carousel-indicators-row" id="car-dots"></div>
-                  </div>
-                </div>
-
-                <!-- Live product demo tabs -->
+                <!-- Hero Motion Banner & Live Product (Above the fold) -->
                 <div class="content-block">
                   <div class="content-block-title" data-i18n="csvEnricherProject.sections.liveProduct">Producto en vivo</div>
 
@@ -130,9 +108,12 @@
                       <div style="display:flex;flex-direction:column;gap:14px;">
                         <div class="demo-video-frame">
                           <video
+                            autoplay
+                            muted
+                            loop
                             controls
                             playsinline
-                            preload="metadata"
+                            preload="auto"
                             width="960"
                             height="540"
                             poster="../assets/media/csv-python-cleaning-16x9.png"
@@ -192,6 +173,28 @@
                         </div>
                       </div>
                     </div>
+                  </div>
+                </div>
+
+                <!-- Screenshot carousel -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="csvEnricherProject.sections.screenshots">Capturas del producto</div>
+
+                  <div class="proj-carousel-wrap" id="proj-carousel">
+                    <div class="carousel-container">
+                      <button type="button" class="carousel-fullscreen-btn" id="fs-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
+                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">1</span></div>
+
+                      <div class="carousel-slides count-1" id="carousel-slides">
+                        <div class="carousel-slide">
+                          <img src="../assets/images/products/csv-analyst.png" alt="Interfaz principal de CSV Analyst para enriquecimiento por lotes con IA" width="1440" height="900" loading="lazy" />
+                        </div>
+                      </div>
+
+                      <button type="button" class="carousel-btn prev" id="car-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+                      <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-indicators-row" id="car-dots"></div>
                   </div>
                 </div>
 

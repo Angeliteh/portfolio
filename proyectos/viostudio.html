@@ -76,68 +76,23 @@
 
               <div class="proj-main">
 
-                <!-- Screenshot carousel -->
-                <div class="content-block">
-                  <div class="content-block-title" data-i18n="viostudioProject.sections.screenshots">Capturas del producto</div>
-
-                  <div class="proj-carousel-wrap" id="proj-carousel">
-                    <div class="carousel-container">
-                      <button type="button" class="carousel-fullscreen-btn" id="fs-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
-                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">2</span></div>
-
-                      <div class="carousel-slides count-2" id="carousel-slides">
-                        <div class="carousel-slide">
-                          <img src="../assets/images/products/viostudio-showroom.jpg" alt="Interfaz Showroom de VioStudio para generación de anuncios" loading="lazy" />
-                        </div>
-                        <div class="carousel-slide">
-                          <img src="../assets/images/products/viostudio.jpg" alt="Frame renderizado en Remotion para comercial vertical 1080x1920" width="960" height="540" loading="lazy" />
-                        </div>
-                      </div>
-
-                      <button type="button" class="carousel-btn prev" id="car-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
-                      <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
-                    </div>
-                    <div class="carousel-indicators-row" id="car-dots"></div>
-                  </div>
-                </div>
-
-                <!-- Demo video & Pipeline tabs -->
+                <!-- Hero Motion Banner (Above the fold) -->
                 <div class="content-block">
                   <div class="content-block-title" data-i18n="viostudioProject.sections.demo">Demo del producto</div>
-
-                  <div class="demo-tabs-wrap">
-                    <div class="demo-tabs-header">
-                      <button type="button" class="demo-tab-btn active" data-tab="video">
-                        <i class="fas fa-play-circle"></i> <span data-i18n="viostudioProject.tabs.video">Clip de muestra</span>
-                      </button>
-                      <button type="button" class="demo-tab-btn" data-tab="pipeline">
-                        <i class="fas fa-wave-square"></i> <span data-i18n="viostudioProject.tabs.pipeline">Audio y render</span>
-                      </button>
-                    </div>
-
-                    <div class="demo-tab-pane active" id="tab-video">
-                      <div class="demo-video-frame">
-                        <video
-                          controls
-                          playsinline
-                          preload="metadata"
-                          width="960"
-                          height="540"
-                          poster="../assets/media/viostudio-showreel-16x9.png"
-                        >
-                          <source src="../assets/media/viostudio-showreel-16x9.mp4" type="video/mp4" />
-                        </video>
-                      </div>
-                    </div>
-
-                    <div class="demo-tab-pane" id="tab-pipeline">
-                      <div style="display:flex;flex-direction:column;gap:14px;">
-                        <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="viostudioProject.audioGuide.title">Pipeline automatizado de guion a MP4</h3>
-                        <p style="font-size:13px;color:var(--text-muted);line-height:1.7;margin:0;" data-i18n="viostudioProject.audioGuide.desc">
-                          Cada comercial combina escenas React parametrizadas en TypeScript, voces neuronales vía ElevenLabs o Kokoro.js local, alineación de subtítulos palabra por palabra, SFX y ducking automático de música antes de codificar en MP4.
-                        </p>
-                      </div>
-                    </div>
+                  <div class="demo-video-frame">
+                    <video
+                      autoplay
+                      muted
+                      loop
+                      controls
+                      playsinline
+                      preload="auto"
+                      width="960"
+                      height="540"
+                      poster="../assets/media/viostudio-showreel-16x9.png"
+                    >
+                      <source src="../assets/media/viostudio-showreel-16x9.mp4" type="video/mp4" />
+                    </video>
                   </div>
                 </div>
 
@@ -222,6 +177,42 @@
                         <p data-i18n="viostudioProject.showroom.s7Desc">Revista tipográfica de alto contraste con cortes rítmicos y diseño sonoro.</p>
                       </div>
                     </div>
+                  </div>
+                </div>
+
+                <!-- Audio & Render guide -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="viostudioProject.tabs.pipeline">Audio y render</div>
+                  <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:10px;">
+                    <h3 style="font-size:15px;font-weight:600;color:var(--text);margin:0;" data-i18n="viostudioProject.audioGuide.title">Pipeline automatizado de guion a MP4</h3>
+                    <p style="font-size:13px;color:var(--text-muted);line-height:1.7;margin:0;" data-i18n="viostudioProject.audioGuide.desc">
+                      Cada comercial combina escenas React parametrizadas en TypeScript, voces neuronales vía ElevenLabs o Kokoro.js local, alineación de subtítulos palabra por palabra, SFX y ducking automático de música antes de codificar en MP4.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Screenshot carousel -->
+                <div class="content-block">
+                  <div class="content-block-title" data-i18n="viostudioProject.sections.screenshots">Capturas del producto</div>
+
+                  <div class="proj-carousel-wrap" id="proj-carousel">
+                    <div class="carousel-container">
+                      <button type="button" class="carousel-fullscreen-btn" id="fs-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
+                      <div class="carousel-counter"><span id="slide-cur">1</span> / <span id="slide-tot">2</span></div>
+
+                      <div class="carousel-slides count-2" id="carousel-slides">
+                        <div class="carousel-slide">
+                          <img src="../assets/images/products/viostudio-showroom.jpg" alt="Interfaz Showroom de VioStudio para generación de anuncios" loading="lazy" />
+                        </div>
+                        <div class="carousel-slide">
+                          <img src="../assets/images/products/viostudio.jpg" alt="Frame renderizado en Remotion para comercial vertical 1080x1920" width="960" height="540" loading="lazy" />
+                        </div>
+                      </div>
+
+                      <button type="button" class="carousel-btn prev" id="car-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+                      <button type="button" class="carousel-btn next" id="car-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="carousel-indicators-row" id="car-dots"></div>
                   </div>
                 </div>
 
