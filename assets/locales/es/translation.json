@@ -422,6 +422,12 @@
     },
     "footer": {
       "portfolio": "Portafolio"
+    },
+    "showroom": {
+      "s1Title": "CRM Leads Cleanup (8,000 filas)",
+      "s1Desc": "Normalización de contactos y deduplicación automática para CRM.",
+      "s2Title": "3 Niveles de Celdas Sucias",
+      "s2Desc": "Dónde fallan fórmulas simples vs. extracción fila por fila con esquema."
     }
   },
   "vioagentsProject": {
@@ -583,6 +589,14 @@
     },
     "footer": {
       "portfolio": "Portafolio"
+    },
+    "showroom": {
+      "s1Title": "DemoMix Multi-Giro",
+      "s1Desc": "Flujos reales de catálogo, objeciones y agenda en WhatsApp Business.",
+      "s2Title": "Caso Clínicas & Citas",
+      "s2Desc": "Calificación de paciente y reserva automática en Google Calendar.",
+      "s3Title": "Notas de Voz + Catálogo",
+      "s3Desc": "Transcripción Whisper, consulta de precios reales y cierre sin alucinar."
     }
   },
   "massmsgProject": {
@@ -1674,7 +1688,8 @@
       "technicalDetails": "Detalles Técnicos",
       "techStack": "Stack Tecnológico",
       "challenges": "Desafíos y Soluciones",
-      "resources": "Información del Proyecto"
+      "resources": "Información del Proyecto",
+      "keyFacts": "Datos clave"
     },
     "meta": {
       "speed": "Velocidad",
@@ -1777,7 +1792,12 @@
     },
     "navigation": {
       "prevProject": "Proyecto Anterior: Remote Mouse",
-      "nextProject": "Siguiente Proyecto: Calculadora de Distancias"
+      "nextProject": "Siguiente Proyecto: Calculadora de Distancias",
+      "backToPortfolio": "Volver al portafolio",
+      "previous": "Anterior",
+      "previousName": "Sistema de Licencias Médicas",
+      "next": "Siguiente",
+      "nextName": "Portafolio Web"
     }
   },
   "distanceCalculatorProject": {
@@ -3199,6 +3219,17 @@
     },
     "footer": {
       "portfolio": "Portafolio"
+    },
+    "showroom": {
+      "title": "Showroom · Muestras por Formato y Estilo (60fps)",
+      "s1Title": "DemoMix Multi-Estilo",
+      "s1Desc": "Compilado vertical 9:16 con UI, tipografía kinética y ritmo de pauta.",
+      "s2Title": "Minimal Meta Ad + SFX",
+      "s2Desc": "Anuncio directo para retención en primeros 2 segundos con diseño sonoro.",
+      "s3Title": "Before / After Ad",
+      "s3Desc": "Contraste visual entre plantilla estática y pieza animada 60fps.",
+      "s4Title": "Animated Showreel (9:16)",
+      "s4Desc": "Transiciones continuas para Reels, TikTok y YouTube Shorts."
     }
   },
   "capriProject": {
@@ -3428,6 +3459,12 @@
     },
     "footer": {
       "portfolio": "Portafolio"
+    },
+    "showroom": {
+      "s1Title": "Galería Completa (4:5)",
+      "s1Desc": "Recorrido animado por estilos editoriales, mapas y pases QR.",
+      "s2Title": "Estilo Vintage (9:16)",
+      "s2Desc": "Vista móvil rápida con música, cuenta regresiva y confirmación WhatsApp."
     }
   }
 }

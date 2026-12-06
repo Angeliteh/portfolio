@@ -422,6 +422,12 @@
     },
     "footer": {
       "portfolio": "Portfolio"
+    },
+    "showroom": {
+      "s1Title": "CRM Leads Cleanup (8,000 Rows)",
+      "s1Desc": "Automated contact normalization and deduplication ready for CRM import.",
+      "s2Title": "3 Levels of Dirty Spreadsheets",
+      "s2Desc": "Where basic formulas break vs. row-by-row schema-locked AI extraction."
     }
   },
   "vioagentsProject": {
@@ -583,6 +589,14 @@
     },
     "footer": {
       "portfolio": "Portfolio"
+    },
+    "showroom": {
+      "s1Title": "Multi-Industry DemoMix",
+      "s1Desc": "Live WhatsApp Business flows for catalog quoting, objections, and booking.",
+      "s2Title": "Clinics & Booking Flow",
+      "s2Desc": "Patient qualification and automated appointment scheduling via Google Calendar.",
+      "s3Title": "Voice Notes + Real Catalog",
+      "s3Desc": "Whisper audio transcription, live price lookup, and zero-hallucination replies."
     }
   },
   "massmsgProject": {
@@ -1647,7 +1661,8 @@
       "technicalDetails": "Technical Details",
       "techStack": "Technology Stack",
       "challenges": "Challenges and Solutions",
-      "resources": "Project Information"
+      "resources": "Project Information",
+      "keyFacts": "Key facts"
     },
     "meta": {
       "speed": "Speed",
@@ -1752,7 +1767,8 @@
       "previous": "Previous",
       "previousName": "Medical License",
       "next": "Next",
-      "nextName": "Web Portfolio"
+      "nextName": "Web Portfolio",
+      "backToPortfolio": "Back to portfolio"
     }
   },
   "distanceCalculatorProject": {
@@ -3429,6 +3445,17 @@
     },
     "footer": {
       "portfolio": "Portfolio"
+    },
+    "showroom": {
+      "title": "Showroom · Format & Style Samples (60fps)",
+      "s1Title": "Multi-Style DemoMix",
+      "s1Desc": "9:16 vertical compilation featuring UI motion, kinetic typography, and ad pacing.",
+      "s2Title": "Minimal Meta Ad + SFX",
+      "s2Desc": "Direct-response ad engineered for 2-second hook retention with custom SFX.",
+      "s3Title": "Before / After Ad",
+      "s3Desc": "Visual contrast between a static template and a 60fps animated motion piece.",
+      "s4Title": "Animated Showreel (9:16)",
+      "s4Desc": "Continuous camera transitions built for Reels, TikTok, and YouTube Shorts."
     }
   },
   "capriProject": {
@@ -3658,6 +3685,12 @@
     },
     "footer": {
       "portfolio": "Portfolio"
+    },
+    "showroom": {
+      "s1Title": "Full Template Gallery (4:5)",
+      "s1Desc": "Animated walkthrough of editorial styles, interactive maps, and QR passes.",
+      "s2Title": "Vintage Editorial Style (9:16)",
+      "s2Desc": "Fast mobile preview with music, countdown timer, and WhatsApp RSVP."
     }
   }
 }
